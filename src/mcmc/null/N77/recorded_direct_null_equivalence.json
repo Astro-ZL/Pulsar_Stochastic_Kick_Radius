@@ -1,0 +1,64 @@
+{
+  "at": "2026-10-28T01:14:28+0800",
+  "original_null47_source": "<original project>/run_code_py/run_LSR_Compair_M_8.py",
+  "source_reference_sha256": "8248357758367455cd031c8807532b33db1c958280e462dc1d4b30868c900cf6",
+  "records": [
+    {
+      "case": "maxwell_fixed",
+      "simulated_arrays_bitwise_equal": true,
+      "rng_consumption_equal": true,
+      "logL_difference": 0.0,
+      "null_prior_dimension": 4,
+      "direct_source": "<original project>/six_null_mcmc_full77_fresh5000_20261028/direct_null_models/maxwell_fixed.py",
+      "null_source_sha256": "dfe0b6950ce1183142e4170bf5716156b5e0d80fc6f86fe30d8157f5cf1b4593"
+    },
+    {
+      "case": "maxwell_marginalized",
+      "simulated_arrays_bitwise_equal": true,
+      "rng_consumption_equal": true,
+      "logL_difference": 0.0,
+      "null_prior_dimension": 6,
+      "direct_source": "<original project>/six_null_mcmc_full77_fresh5000_20261028/direct_null_models/maxwell_marginalized.py",
+      "null_source_sha256": "db8819d9c6ff458e9f519da32e900ff3853fdd812c5d8e29a2dec6555d0b5369"
+    },
+    {
+      "case": "lognormal_fixed",
+      "simulated_arrays_bitwise_equal": true,
+      "rng_consumption_equal": true,
+      "logL_difference": 0.0,
+      "null_prior_dimension": 5,
+      "direct_source": "<original project>/six_null_mcmc_full77_fresh5000_20261028/direct_null_models/lognormal_fixed.py",
+      "null_source_sha256": "c128d6b664f8d5e56d66fa9d8232d9e7141d3ca2766d58ccede9f66d52f139c1"
+    },
+    {
+      "case": "lognormal_marginalized",
+      "simulated_arrays_bitwise_equal": true,
+      "rng_consumption_equal": true,
+      "logL_difference": 0.0,
+      "null_prior_dimension": 7,
+      "direct_source": "<original project>/six_null_mcmc_full77_fresh5000_20261028/direct_null_models/lognormal_marginalized.py",
+      "null_source_sha256": "0b3f5daa195e581e28e04cf7e7aa90b695486385a7e9aecbbfd4c39e8dc05310"
+    },
+    {
+      "case": "gamma_fixed",
+      "simulated_arrays_bitwise_equal": true,
+      "rng_consumption_equal": true,
+      "logL_difference": 0.0,
+      "null_prior_dimension": 5,
+      "direct_source": "<original project>/six_null_mcmc_full77_fresh5000_20261028/direct_null_models/gamma_fixed.py",
+      "null_source_sha256": "58e0dd1ed775b4dc3beb9d5fedc68d28531a75f91b721eef2f0f5513ae579ff6"
+    },
+    {
+      "case": "gamma_marginalized",
+      "simulated_arrays_bitwise_equal": true,
+      "rng_consumption_equal": true,
+      "logL_difference": 0.0,
+      "null_prior_dimension": 7,
+      "direct_source": "<original project>/six_null_mcmc_full77_fresh5000_20261028/direct_null_models/gamma_marginalized.py",
+      "null_source_sha256": "75db6a699877b5bac05d8cb75dea01d168a3254c47efca82d984f2a1b5b30bb6"
+    }
+  ],
+  "simulation_size": 5000,
+  "production_rng_seed_policy_unchanged": "OS entropy; no fixed numeric seed; no fixed simulation cache",
+  "scope": "Same-random-state diagnostic only. No production cache introduced; active jobs untouched during this comparison."
+}

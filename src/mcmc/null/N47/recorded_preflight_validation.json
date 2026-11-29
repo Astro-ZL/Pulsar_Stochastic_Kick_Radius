@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "at": "2026-10-26T20:41:01+0800",
+  "records": [
+    {
+      "case": "maxwell_marginalized",
+      "n_parameters": 6,
+      "fresh_logL_repeats": [
+        -43.461040680137316,
+        -43.701224195424786
+      ],
+      "four_step_chain_logL_max": -41.72361709029523,
+      "source_sha256": "7062eaf08e6c3e61fcf5b1831fdc27c0ff88ad9dbb7e96b2bf4ab05f74d7fb87"
+    },
+    {
+      "case": "lognormal_marginalized",
+      "n_parameters": 7,
+      "fresh_logL_repeats": [
+        -48.50177299526155,
+        -49.17950189539573
+      ],
+      "four_step_chain_logL_max": -46.21224056335667,
+      "source_sha256": "2e2071bf21a0d72d2c9e954f9a1bef0466372b6f71ca6397066fee3d4e3f5929"
+    },
+    {
+      "case": "lognormal_fixed",
+      "n_parameters": 5,
+      "fresh_logL_repeats": [
+        -49.60559621015808,
+        -47.65971675996035
+      ],
+      "four_step_chain_logL_max": -47.518135601564644,
+      "source_sha256": "47ad473ed3c98ab7612ffe8dffadac53d5dcd3dd3fe063f502f2920231e29257"
+    },
+    {
+      "case": "gamma_fixed",
+      "n_parameters": 5,
+      "fresh_logL_repeats": [
+        -47.050169376288004,
+        -47.37233783637174
+      ],
+      "four_step_chain_logL_max": -45.594395063579555,
+      "source_sha256": "da7d220ba752c2c211826b06608a0ad3f1d8556f0ec45883fb77ba0e7cafbac7"
+    },
+    {
+      "case": "gamma_marginalized",
+      "n_parameters": 7,
+      "fresh_logL_repeats": [
+        -47.49063172100283,
+        -45.26177967649987
+      ],
+      "four_step_chain_logL_max": -41.95970690190413,
+      "source_sha256": "a4d664def4bde235d25208518296ba5370afb7ab0b0c1d7809309fe02be16e5f"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "created_at": "2026-10-28T00:50:27+0800",
+  "approved_scope": "Six full-sample 77-source null MCMC configurations, original fresh population likelihood; posterior pkl and highest recorded logL on multi-terabyte server disk.",
+  "n_obs": 77,
+  "n_sim": 5000,
+  "steps_per_chain": 2000,
+  "burn_in": 600,
+  "source_full_radius_prior_km": [
+    0.1,
+    50.0
+  ],
+  "radius_is_sampled_in_null": false,
+  "likelihood_mode": "Fresh population every likelihood call; no fixed population cache. Per-chain RNG seeds retained for reproducibility.",
+  "null_implementation": "Execute frozen unmodified original full-generator and KDE functions with zeta=0. Internal R=10, sin_alpha=sin_beta=0.5 are unused constants and are not null posterior parameters.",
+  "data_sha256": {
+    "period_1_new_77.txt": "22bdeca65acddac896ec766dccce8b3010843248dc6fa99741f9d4f4fdea59f5",
+    "vpec_lsr_samples_matrix_77x100.txt": "2062ee3b73bfc62cdfcf3a2498cf42b55952fda015a598f859c71ff7e7ef98f3"
+  },
+  "lanes": {
+    "lane_300": {
+      "workers": 300,
+      "order": [
+        "maxwell_fixed",
+        "lognormal_fixed",
+        "gamma_fixed"
+      ]
+    },
+    "lane_200": {
+      "workers": 200,
+      "order": [
+        "maxwell_marginalized",
+        "lognormal_marginalized",
+        "gamma_marginalized"
+      ]
+    }
+  },
+  "configurations": {
+    "maxwell_fixed": {
+      "original_source": "<original project>/run_code_py/run_LSR_77_M_8.py",
+      "source_snapshot": "source_snapshots/run_LSR_77_M_8.py",
+      "source_sha256": "da2199a06627305ecd545921598f72d071b6f86bef3edb79073cbc50fdb7938b",
+      "n_velocity": 1,
+      "columns": [
+        "sigma_v",
+        "Pb_ms",
+        "k_w",
+        "f_evo"
+      ],
+      "initial": [
+        265,
+        400.0,
+        1.0,
+        5.0
+      ],
+      "proposal_steps": [
+        10,
+        20.0,
+        0.05,
+        0.2
+      ],
+      "n_chains": 200,
+      "workers": 300,
+      "posterior_filename": "posterior_all_M_77_no_kick_spinup_4param.pkl",
+      "model_name": "M_all77_null_fixed",
+      "source_full_radius_prior_km": [
+        0.1,
+        50.0
+      ],
+      "original_source_sha256": "3a0b0138d5a1c1f0dab2ab68ee17205a598350df6acdb2fda3f5cc4118cd8bf7"
+    },
+    "maxwell_marginalized": {
+      "original_source": "<original project>/run_code_py/run_LSR_77_M_10.py",
+      "source_snapshot": "source_snapshots/run_LSR_77_M_10.py",
+      "source_sha256": "fd70324d42921c73213feec26056240d099e59b865ab5a9117ef82c5ed4ad411",
+      "n_velocity": 1,
+      "columns": [
+        "sigma_v",
+        "Pb_ms",
+        "k_w",
+        "f_evo",
+        "M_sol",
+        "I_45"
+      ],
+      "initial": [
+        265,
+        400.0,
+        1.0,
+        5.0,
+        1.4,
+        1.0
+      ],
+      "proposal_steps": [
+        10,
+        20.0,
+        0.05,
+        0.2,
+        0.05,
+        0.05
+      ],
+      "n_chains": 200,
+      "workers": 200,
+      "posterior_filename": "posterior_all_M_77_no_kick_spinup_6param.pkl",
+      "model_name": "M_all77_null_MI",
+      "source_full_radius_prior_km": [
+        0.1,
+        50.0
+      ],
+      "original_source_sha256": "fe8663f0af1b4627f2faa5554ead9e951b54e0c4f13a6b49170e80af7d14f7e8"
+    },
+    "lognormal_fixed": {
+      "original_source": "<original project>/run_code_py/run_LSR_77_LN_9.py",
+      "source_snapshot": "source_snapshots/run_LSR_77_LN_9.py",
+      "source_sha256": "3e234c1b9046d15c38dff3186236af98ff4840ed87ce33820748a1b1d5b03346",
+      "n_velocity": 2,
+      "columns": [
+        "mu_log",
+        "sigma_log",
+        "Pb_ms",
+        "k_w",
+        "f_evo"
+      ],
+      "initial": [
+        5.5,
+        0.5,
+        400.0,
+        1.0,
+        5.0
+      ],
+      "proposal_steps": [
+        0.05,
+        0.03,
+        20.0,
+        0.05,
+        0.2
+      ],
+      "n_chains": 200,
+      "workers": 300,
+      "posterior_filename": "posterior_all_LN_77_no_kick_spinup_5param.pkl",
+      "model_name": "LN_all77_null_fixed",
+      "source_full_radius_prior_km": [
+        0.1,
+        50.0
+      ],
+      "original_source_sha256": "cc6bbb196fb6488f51e27e2a247c79165f463a25c39744c19047e02edba6f12c"
+    },
+    "lognormal_marginalized": {
+      "original_source": "<original project>/run_code_py/run_LSR_77_LN_11.py",
+      "source_snapshot": "source_snapshots/run_LSR_77_LN_11.py",
+      "source_sha256": "fcaa6bac01f461d44f6d96610d7046b3a18cf190dad3665c1c72f8aec68f0b29",
+      "n_velocity": 2,
+      "columns": [
+        "mu_log",
+        "sigma_log",
+        "Pb_ms",
+        "k_w",
+        "f_evo",
+        "M_sol",
+        "I_45"
+      ],
+      "initial": [
+        5.5,
+        0.5,
+        400.0,
+        1.0,
+        5.0,
+        1.4,
+        1.0
+      ],
+      "proposal_steps": [
+        0.05,
+        0.03,
+        20.0,
+        0.05,
+        0.2,
+        0.05,
+        0.05
+      ],
+      "n_chains": 500,
+      "workers": 200,
+      "posterior_filename": "posterior_all_LN_77_no_kick_spinup_7param.pkl",
+      "model_name": "LN_all77_null_MI",
+      "source_full_radius_prior_km": [
+        0.1,
+        50.0
+      ],
+      "original_source_sha256": "a510b985c66cb258aff69f898da8271f1ace4e4163472a767130d9251a559ee8"
+    },
+    "gamma_fixed": {
+      "original_source": "<original project>/run_code_py/run_LSR_77_G_9.py",
+      "source_snapshot": "source_snapshots/run_LSR_77_G_9.py",
+      "source_sha256": "9952b5ee8a72bc2c86104381a72ba7f2fd84d6f89d8bd46041c5a9fe3d4407a2",
+      "n_velocity": 2,
+      "columns": [
+        "k_gamma",
+        "theta_gamma",
+        "Pb_ms",
+        "k_w",
+        "f_evo"
+      ],
+      "initial": [
+        2,
+        150,
+        400.0,
+        1.0,
+        5.0
+      ],
+      "proposal_steps": [
+        0.1,
+        10,
+        20.0,
+        0.05,
+        0.2
+      ],
+      "n_chains": 200,
+      "workers": 300,
+      "posterior_filename": "posterior_all_G_77_no_kick_spinup_5param.pkl",
+      "model_name": "G_all77_null_fixed",
+      "source_full_radius_prior_km": [
+        0.1,
+        50.0
+      ],
+      "original_source_sha256": "44f3d641ee1628e288e080fdfd4807310839caea6e3680c566ecb9fcc19de088"
+    },
+    "gamma_marginalized": {
+      "original_source": "<original project>/run_code_py/run_LSR_77_G_11.py",
+      "source_snapshot": "source_snapshots/run_LSR_77_G_11.py",
+      "source_sha256": "11da79b9ca638b5a6c543b9d5452d3f984c53633642e8453e2a32b56f6288cee",
+      "n_velocity": 2,
+      "columns": [
+        "k_gamma",
+        "theta_gamma",
+        "Pb_ms",
+        "k_w",
+        "f_evo",
+        "M_sol",
+        "I_45"
+      ],
+      "initial": [
+        2,
+        150,
+        400.0,
+        1.0,
+        5.0,
+        1.4,
+        1.0
+      ],
+      "proposal_steps": [
+        0.1,
+        10,
+        20.0,
+        0.05,
+        0.2,
+        0.05,
+        0.05
+      ],
+      "n_chains": 200,
+      "workers": 200,
+      "posterior_filename": "posterior_all_G_77_no_kick_spinup_7param.pkl",
+      "model_name": "G_all77_null_MI",
+      "source_full_radius_prior_km": [
+        0.1,
+        50.0
+      ],
+      "original_source_sha256": "0f8ff9b07ed001f084dc52c7fb7bbb38bc42e637f5b3c1a18c02a188c82f9a68"
+    }
+  },
+  "chain_count_policy": "Retain original full-77 script chain counts independently of worker limits: five configurations 200 chains; Log-normal marginalized 500 chains.",
+  "logL_max_scope": "Highest actual initial/proposal stochastic log-likelihood encountered, plus separate post-burn chain maximum, parameters, chain ID, seed, step. Not a validated deterministic global optimum.",
+  "logZ": {
+    "computed": false,
+    "reason": "Ordinary Metropolis-Hastings MCMC does not estimate Bayesian evidence. Highest value is recorded as logL consistently with prior tasks."
+  },
+  "shared_priors": {
+    "Pb_ms": [
+      10,
+      5000
+    ],
+    "k_w": [
+      0.1,
+      5
+    ],
+    "f_evo": [
+      1,
+      50
+    ],
+    "M_sol": [
+      0.8,
+      2.5
+    ],
+    "I_45": [
+      0.5,
+      3.0
+    ]
+  },
+  "velocity_priors": {
+    "sigma_v": [
+      10,
+      1500
+    ],
+    "mu_log": [
+      4,
+      7.5
+    ],
+    "sigma_log": [
+      0.1,
+      2
+    ],
+    "k_gamma": [
+      0.5,
+      10
+    ],
+    "theta_gamma": [
+      10,
+      1000
+    ]
+  },
+  "fixed_chain_seed": false,
+  "random_seed_policy": "No fixed numeric seeds. Each chain calls np.random.seed(None), initialized independently from OS entropy. Every likelihood evaluation draws 5000 new simulation sources. Initial/current RNG states are saved only for audit and checkpoint recovery.",
+  "runner_sha256": "b6c6d67ff82cd8b2182c6f6b8c1f1f88cbc1a4a7307c17f23a14274b04d06deb",
+  "queue_manager_sha256": "c2aaba5dcac6063d0bef4c385e29c9ce96dcb74126bd92eed61b14e5a5a701d8"
+}

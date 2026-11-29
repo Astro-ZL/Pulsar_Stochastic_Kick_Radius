@@ -1,0 +1,37 @@
+{
+  "model": "full",
+  "case": "gamma_marginalized",
+  "n_obs": 77,
+  "n_sim": 20000,
+  "logL_max": -65.80264493430374,
+  "theta": [
+    2.6671384987058318,
+    121.91478261175608,
+    30.30068362154344,
+    0.6457709495361768,
+    0.5331323208328921,
+    0.5921808740508915,
+    1316.4734145086154,
+    0.8918341155153161,
+    16.280981713266623,
+    1.1781710099845868,
+    1.8146776553696768
+  ],
+  "columns": [
+    "k_gamma",
+    "theta_gamma",
+    "R_eff",
+    "zeta",
+    "sin_alpha",
+    "sin_beta",
+    "Pb_ms",
+    "k_w",
+    "f_evo",
+    "M_sol",
+    "I_45"
+  ],
+  "sample_index": 15157,
+  "scope": "Highest deterministic log-likelihood stored by dynesty; not a proven global optimum.",
+  "fixed_simulation_cache": true,
+  "simulation_seed": 12345
+}

@@ -1,0 +1,61 @@
+{
+  "created_at": "2026-10-26T20:20:58+0800",
+  "run_directory": "<original project>/run_code_py/evidence_marginalized_LN_G_prior50_20261026",
+  "n_obs": 47,
+  "radius_prior_km": [
+    0.1,
+    50.0
+  ],
+  "structure": "M/I marginalized; priors match original 11-parameter MCMC and older 50 km evidence setup",
+  "settings": {
+    "n_sim": 20000,
+    "sim_seed": 12345,
+    "dynesty_full_seed": 202601,
+    "dynesty_null_seed": 202602,
+    "nlive_full": 1000,
+    "nlive_zero": 800,
+    "dlogz": 0.05,
+    "walks": 50,
+    "sample": "rwalk",
+    "bound": "multi"
+  },
+  "lanes": {
+    "full": {
+      "workers": 300,
+      "order": [
+        "lognormal",
+        "gamma"
+      ]
+    },
+    "zero": {
+      "workers": 200,
+      "order": [
+        "lognormal",
+        "gamma"
+      ]
+    }
+  },
+  "original_scripts_unchanged": true,
+  "models": {
+    "lognormal": {
+      "source": "<original project>/run_code_py/evidence_marginalized_LN_G_paper_priors_20261026/run_lognormal_marginalized.py",
+      "source_sha256": "bb225cb74ee105a5841ab398ccf0eda624f99894a09ebb7aebff385d492a73b4",
+      "script": "<original project>/run_code_py/evidence_marginalized_LN_G_prior50_20261026/run_lognormal_marginalized.py",
+      "script_sha256": "4c7d65fef6a8d04ce896b6d7743e0b6494c533b126bd6d69e4122c3f251ec062",
+      "full_ndim": 11,
+      "null_ndim": 7
+    },
+    "gamma": {
+      "source": "<original project>/run_code_py/evidence_marginalized_LN_G_paper_priors_20261026/run_gamma_marginalized.py",
+      "source_sha256": "16bda28d1b4b1d85700acf2d4802395cccddff360d8c79dd712c5344f656a228",
+      "script": "<original project>/run_code_py/evidence_marginalized_LN_G_prior50_20261026/run_gamma_marginalized.py",
+      "script_sha256": "a5d12a60f80766b1867607fe1ffdf3aec88fd1b9961b9f79a7fb330e4936ca83",
+      "full_ndim": 11,
+      "null_ndim": 7
+    }
+  },
+  "data_sha256": {
+    "period_2_new_47.txt": "a3e3746091486002a6f134c130a0cb7598f972913400b4c2b08ed05952259c82",
+    "vpec_lsr_samples_matrix_47x100.txt": "77d3d2b54780b8f59e955554043918f0a3afd5eb34168272312d3dceafadacee"
+  }
+}

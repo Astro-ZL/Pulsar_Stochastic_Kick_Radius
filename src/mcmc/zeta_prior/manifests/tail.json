@@ -1,0 +1,125 @@
+{
+  "description": "Young N47 Maxwellian zeta_J prior-tail test; original stochastic KDE likelihood",
+  "created_at": "2026-11-05T21:50:31.036821",
+  "prior_R_eff_km": [
+    0.1,
+    50.0
+  ],
+  "common_sampler": "same multi-start mixture MH (local, wide, ridge) as Nov-3 sweep; 8000 steps / chain; 30% burn-in; 5000 simulated sources per likelihood",
+  "batch1": [
+    "maxwell_fixed_zeta0to200",
+    "maxwell_marginalized_zeta0to200",
+    "maxwell_fixed_zeta0to500",
+    "maxwell_marginalized_zeta0to500",
+    "maxwell_fixed_zeta0to800"
+  ],
+  "batch2_after_all_batch1": [
+    "maxwell_marginalized_zeta0to800"
+  ],
+  "max_workers_simultaneous": 500,
+  "cases": {
+    "maxwell_fixed_zeta0to200": {
+      "case": "maxwell_fixed_zeta0to200",
+      "kind": "fixed",
+      "zeta_range": [
+        0,
+        200
+      ],
+      "workers": 100,
+      "chain_steps": 8000,
+      "burnin": 0.3,
+      "proposal_zeta_broad_sigma": 3.0,
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/scripts/maxwell_fixed_zeta0to200.py",
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/results/maxwell_fixed_zeta0to200/posterior_young_M_47_8param.pkl",
+      "source": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_fixed_zeta0to1000.py",
+      "source_sha256": "dbe21a1355c5caf2df8699489debe4cc6b9effde645b7826762e85350c63dcfa",
+      "script_sha256": "c0a772e1aa5a62c75996556ce4a9a762b6eda11ce57e665ae1afdb5a78213490"
+    },
+    "maxwell_marginalized_zeta0to200": {
+      "case": "maxwell_marginalized_zeta0to200",
+      "kind": "marginalized",
+      "zeta_range": [
+        0,
+        200
+      ],
+      "workers": 100,
+      "chain_steps": 8000,
+      "burnin": 0.3,
+      "proposal_zeta_broad_sigma": 3.0,
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/scripts/maxwell_marginalized_zeta0to200.py",
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/results/maxwell_marginalized_zeta0to200/posterior_young_47_10param.pkl",
+      "source": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_marginalized_zeta0to1000.py",
+      "source_sha256": "a9afd22323006fcebed1bb214963f521d3925997a873b1d428d0b28d5bdea03c",
+      "script_sha256": "47ab06b8ba36ca002bc52b629d2a13f2a1af55d09b645cac4b94a2773c28c7a6"
+    },
+    "maxwell_fixed_zeta0to500": {
+      "case": "maxwell_fixed_zeta0to500",
+      "kind": "fixed",
+      "zeta_range": [
+        0,
+        500
+      ],
+      "workers": 100,
+      "chain_steps": 8000,
+      "burnin": 0.3,
+      "proposal_zeta_broad_sigma": 6.0,
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/scripts/maxwell_fixed_zeta0to500.py",
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/results/maxwell_fixed_zeta0to500/posterior_young_M_47_8param.pkl",
+      "source": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_fixed_zeta0to1000.py",
+      "source_sha256": "dbe21a1355c5caf2df8699489debe4cc6b9effde645b7826762e85350c63dcfa",
+      "script_sha256": "5dd214bd3e313133eaee6016a3fdc7fed716544bf52b3fdb3a41a3ca768b5cb5"
+    },
+    "maxwell_marginalized_zeta0to500": {
+      "case": "maxwell_marginalized_zeta0to500",
+      "kind": "marginalized",
+      "zeta_range": [
+        0,
+        500
+      ],
+      "workers": 100,
+      "chain_steps": 8000,
+      "burnin": 0.3,
+      "proposal_zeta_broad_sigma": 6.0,
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/scripts/maxwell_marginalized_zeta0to500.py",
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/results/maxwell_marginalized_zeta0to500/posterior_young_47_10param.pkl",
+      "source": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_marginalized_zeta0to1000.py",
+      "source_sha256": "a9afd22323006fcebed1bb214963f521d3925997a873b1d428d0b28d5bdea03c",
+      "script_sha256": "4424e086a4aa349b168ea426236b0774e6c4bfc14c2e16c06213d54f1839d1e5"
+    },
+    "maxwell_fixed_zeta0to800": {
+      "case": "maxwell_fixed_zeta0to800",
+      "kind": "fixed",
+      "zeta_range": [
+        0,
+        800
+      ],
+      "workers": 100,
+      "chain_steps": 8000,
+      "burnin": 0.3,
+      "proposal_zeta_broad_sigma": 9.0,
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/scripts/maxwell_fixed_zeta0to800.py",
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/results/maxwell_fixed_zeta0to800/posterior_young_M_47_8param.pkl",
+      "source": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_fixed_zeta0to1000.py",
+      "source_sha256": "dbe21a1355c5caf2df8699489debe4cc6b9effde645b7826762e85350c63dcfa",
+      "script_sha256": "5288a1be8e96c1fe0019387c6b7140fb18d55ffc6c7447c01ba4b9e603eaf337"
+    },
+    "maxwell_marginalized_zeta0to800": {
+      "case": "maxwell_marginalized_zeta0to800",
+      "kind": "marginalized",
+      "zeta_range": [
+        0,
+        800
+      ],
+      "workers": 500,
+      "chain_steps": 8000,
+      "burnin": 0.3,
+      "proposal_zeta_broad_sigma": 9.0,
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/scripts/maxwell_marginalized_zeta0to800.py",
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_tail_sweep_20261105/results/maxwell_marginalized_zeta0to800/posterior_young_47_10param.pkl",
+      "source": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_marginalized_zeta0to1000.py",
+      "source_sha256": "a9afd22323006fcebed1bb214963f521d3925997a873b1d428d0b28d5bdea03c",
+      "script_sha256": "1ba5ab3a2770da9f16e0d8c13895e8ff00aacb2ad61cb324420823250a140f65"
+    }
+  },
+  "note": "MPI is not used; 100 or 500 parallel independent MH chains within each Python process. Completion is not convergence; evaluate Rhat ESS after all outputs."
+}

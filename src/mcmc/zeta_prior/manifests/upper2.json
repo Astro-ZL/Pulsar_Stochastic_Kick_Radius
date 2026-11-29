@@ -1,0 +1,96 @@
+{
+  "experiment": "young47_nonfixed_simulation_MCMC_zeta_J_uniform_0_2",
+  "created_at": "2026-11-02T23:52:29.738080+08:00",
+  "root": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102",
+  "physics_change_only": "zeta prior upper limit 1.0 to 2.0",
+  "steps_per_chain": 4000,
+  "burnin_fraction": 0.3,
+  "simulation_sources_per_likelihood": 5000,
+  "radius_prior_km": [
+    0.1,
+    50.0
+  ],
+  "lanes": {
+    "300": [
+      "lognormal_fixed",
+      "maxwell_fixed",
+      "gamma_fixed"
+    ],
+    "200": [
+      "lognormal_marginalized",
+      "maxwell_marginalized",
+      "gamma_marginalized"
+    ]
+  },
+  "cases": {
+    "lognormal_fixed": {
+      "source": "<original project>/run_code_py/run_LSR_47_LN_9.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_LN_9.py",
+      "workers": 300,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/results/lognormal_fixed/posterior_young_LN_47_9param.pkl",
+      "original_sha256": "47ad473ed3c98ab7612ffe8dffadac53d5dcd3dd3fe063f502f2920231e29257",
+      "run_sha256": "ed282992195df9ac9bc806b629b08465bcd51479a6432779bc972d0f01a79c1e",
+      "source_model_name_note": null,
+      "initial_zeta_J": 1.0,
+      "steps_per_chain": 4000
+    },
+    "maxwell_fixed": {
+      "source": "<original project>/run_code_py/run_LSR_47_M_8.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_8.py",
+      "workers": 300,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/results/maxwell_fixed/posterior_young_M_47_8param.pkl",
+      "original_sha256": "8e0ce182518f3c24c52b6e7e153d7fd5d2f156f837250637301ea9c2b645fb7c",
+      "run_sha256": "cf26ef240dd8da11917049f116894ed56ab9bb1ede40b1e0cefeb2aa0f210c98",
+      "source_model_name_note": null,
+      "initial_zeta_J": 1.0,
+      "steps_per_chain": 4000
+    },
+    "gamma_fixed": {
+      "source": "<original project>/run_code_py/run_LSR_47_G_9.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_G_9.py",
+      "workers": 300,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/results/gamma_fixed/posterior_young_47_G_9param.pkl",
+      "original_sha256": "da7d220ba752c2c211826b06608a0ad3f1d8556f0ec45883fb77ba0e7cafbac7",
+      "run_sha256": "d93f34fcb6771447ae672d0228fab7b28ba399794b7275b0daf79127175e6852",
+      "source_model_name_note": "Corrected pre-existing output metadata Gamma_77_9_Param to Gamma_47_9_Param in pending copied script only; no numerical physics changed.",
+      "initial_zeta_J": 1.0,
+      "steps_per_chain": 4000
+    },
+    "lognormal_marginalized": {
+      "source": "<original project>/run_code_py/run_LSR_47_LN_11.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_LN_11.py",
+      "workers": 200,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/results/lognormal_marginalized/posterior_young_47_11param.pkl",
+      "original_sha256": "2e2071bf21a0d72d2c9e954f9a1bef0466372b6f71ca6397066fee3d4e3f5929",
+      "run_sha256": "1f9e88ea7d3fd3c0528ea6083ac4ae8ac7c1bfa011e5871ae2e1e859f44cf999",
+      "source_model_name_note": null,
+      "initial_zeta_J": 1.0,
+      "steps_per_chain": 4000
+    },
+    "maxwell_marginalized": {
+      "source": "<original project>/run_code_py/run_LSR_47_M_10.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_10.py",
+      "workers": 200,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/results/maxwell_marginalized/posterior_young_47_10param.pkl",
+      "original_sha256": "7062eaf08e6c3e61fcf5b1831fdc27c0ff88ad9dbb7e96b2bf4ab05f74d7fb87",
+      "run_sha256": "3b25155c9dcebc435f970e21937e92618ae108dba2873a33d03085395adea54f",
+      "source_model_name_note": null,
+      "initial_zeta_J": 1.0,
+      "steps_per_chain": 4000
+    },
+    "gamma_marginalized": {
+      "source": "<original project>/run_code_py/run_LSR_47_G_11.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_G_11.py",
+      "workers": 200,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/results/gamma_marginalized/posterior_young_47_G_11param.pkl",
+      "original_sha256": "a4d664def4bde235d25208518296ba5370afb7ab0b0c1d7809309fe02be16e5f",
+      "run_sha256": "0bc5d5b656b92e660bb6364faa1222043db11ff0f7a743a02a064e5846d4018c",
+      "source_model_name_note": null,
+      "initial_zeta_J": 1.0,
+      "steps_per_chain": 4000
+    }
+  },
+  "initial_zeta_J": 1.0,
+  "initial_perturbation_fraction": 0.01,
+  "restart_note": "Previous 2000-step zeta0=0.5 runs cancelled after 50 steps; no posterior files. Restart 4000-step zeta0=1.0, all six."
+}

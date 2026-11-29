@@ -1,0 +1,85 @@
+{
+  "case": "maxwell_fixed",
+  "n_obs": 77,
+  "n_sim": 5000,
+  "fixed_chain_seed": false,
+  "fixed_simulation_cache": false,
+  "posterior_file": "results/mcmc_null/N77/maxwell_fixed/posterior_all_M_77_no_kick_spinup_4param.pkl.gz",
+  "n_samples": 280000,
+  "quantiles_16_50_84": {
+    "sigma_v": [
+      197.87914418759584,
+      211.53257753545293,
+      226.25723179565813
+    ],
+    "Pb_ms": [
+      206.31702373081941,
+      346.5675617771238,
+      593.8768833517008
+    ],
+    "k_w": [
+      0.7537255457206967,
+      0.8765863710115794,
+      0.9992724392424973
+    ],
+    "f_evo": [
+      2.4550678826358023,
+      4.250381263535889,
+      7.020894901284006
+    ]
+  },
+  "derived": {
+    "P0_rms_ms": [
+      206.31702373081941,
+      346.5675617771238,
+      593.8768833517008
+    ],
+    "T_before_selection_ms": [
+      1261.07631780971,
+      1444.7720441232343,
+      1681.901396963029
+    ],
+    "Weibull_birth_scale_ms": [
+      121.06362000324316,
+      205.2444052219663,
+      360.62261958874285
+    ]
+  },
+  "diagnostics": {
+    "basic_split_Rhat": {
+      "sigma_v": 1.0307340697369907,
+      "Pb_ms": 2.6461632381549167,
+      "k_w": 1.0856411229700904,
+      "f_evo": 2.8058159055614937
+    },
+    "n_chains": 200,
+    "postburn_steps_per_chain": 1400,
+    "mean_acceptance": 0.26299500000000003,
+    "rank_normalized_Rhat": {
+      "sigma_v": 1.0297240737826048,
+      "Pb_ms": 2.5730831185791745,
+      "k_w": 1.0851671492184152,
+      "f_evo": 2.659251523784755
+    },
+    "ESS_bulk": {
+      "sigma_v": 5070.4971776759585,
+      "Pb_ms": 238.33431380686483,
+      "k_w": 1724.9721416071952,
+      "f_evo": 235.49202164560535
+    },
+    "ESS_tail": {
+      "sigma_v": 6539.12230085555,
+      "Pb_ms": 329.3544288659549,
+      "k_w": 2485.2294892395894,
+      "f_evo": 312.2194388287643
+    },
+    "derived_basic_split_Rhat": {
+      "P0_rms_ms": 2.6461632381549167,
+      "T_before_selection_ms": 1.0546336398660374
+    }
+  },
+  "logL_max": -64.90239329821475,
+  "logL_max_postburn_chain": -65.31209959082472,
+  "logL_max_metadata": "<original project>/six_null_mcmc_full77_fresh5000_20261028/maxwell_fixed/logL_max.json",
+  "finished_at": "2026-10-28T02:52:44+0800"
+}

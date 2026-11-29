@@ -1,0 +1,106 @@
+{
+  "name": "lognormal_marginalized",
+  "completed": "2026-10-27T05:35:18",
+  "method": "Deterministic production KDE log-likelihood, direct saved-sample re-evaluation, exact full-null mapping, multistart bounded Powell profiling over identifiable velocity, Weibull shape, total observed-period scale.",
+  "not_global_proof": true,
+  "regular_BIC_warning": "Nominal parameter counting violates model regularity/identifiability assumptions.",
+  "sample_logL": {
+    "full": -37.73322583448095,
+    "null": -37.73315631932564
+  },
+  "saved_logL_recheck": {
+    "full": -37.73322583448095,
+    "null": -37.73315631932564
+  },
+  "mapping_likelihood_difference": {
+    "null_to_full": 0.0,
+    "full_to_null": -1.4210854715202004e-14
+  },
+  "optimization": [
+    {
+      "start": "saved_null",
+      "maxfev": 190,
+      "nfev": 48,
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "logL_at_solution": -37.78442466308916,
+      "params_reduced": [
+        5.80542656446284,
+        0.5604054017404085,
+        3.0923567345326637,
+        0.8449123222741444
+      ],
+      "params_null": [
+        5.80542656446284,
+        0.5604054017404085,
+        174.9329952712872,
+        0.8449123222741444,
+        7.0710678118654755,
+        1.4,
+        1.0
+      ]
+    },
+    {
+      "start": "saved_full_mapped",
+      "maxfev": 190,
+      "nfev": 48,
+      "success": true,
+      "message": "Optimization terminated successfully.",
+      "logL_at_solution": -37.791966314782755,
+      "params_reduced": [
+        5.806003379722036,
+        0.5608546771246913,
+        3.097153455042402,
+        0.8492985084830237
+      ],
+      "params_null": [
+        5.806003379722036,
+        0.5608546771246913,
+        176.87581454380688,
+        0.8492985084830237,
+        7.0710678118654755,
+        1.4,
+        1.0
+      ]
+    }
+  ],
+  "n_target_evaluations": 96,
+  "best_full": {
+    "origin": "nested_null_as_full",
+    "logL": -37.73315631932564,
+    "params": [
+      5.81774076730151,
+      0.5571116378230352,
+      1.0,
+      0.0,
+      0.5,
+      0.5,
+      63.64510722186551,
+      0.763509076784,
+      19.12674507209253,
+      1.6667616237940193,
+      1.8930680987231807
+    ]
+  },
+  "best_null": {
+    "origin": "nested_zero",
+    "logL": -37.73315631932564,
+    "params": [
+      5.81774076730151,
+      0.5571116378230352,
+      63.64510722186551,
+      0.763509076784,
+      19.12674507209253,
+      1.6667616237940193,
+      1.8930680987231807
+    ]
+  },
+  "refined_BIC": {
+    "full": 117.81793625746192,
+    "null": 102.41734585062169,
+    "delta_full_minus_null": 15.400590406840234
+  },
+  "refined_delta_logL_full_minus_null": 0.0,
+  "elapsed_s": 214.56867814064026,
+  "radius_prior_max_km": 50
+}

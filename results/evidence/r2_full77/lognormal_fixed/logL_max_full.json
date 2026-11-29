@@ -1,0 +1,33 @@
+{
+  "model": "full",
+  "case": "lognormal_fixed",
+  "n_obs": 77,
+  "n_sim": 20000,
+  "logL_max": -66.50653381941748,
+  "theta": [
+    5.628806014087478,
+    0.6047497571558976,
+    6.312393365749458,
+    0.3259800902929727,
+    0.7939031699243189,
+    0.20212170864499615,
+    3285.741385974991,
+    0.8922856452671943,
+    16.24711563470543
+  ],
+  "columns": [
+    "mu_log",
+    "sigma_log",
+    "R_eff",
+    "zeta",
+    "sin_alpha",
+    "sin_beta",
+    "Pb_ms",
+    "k_w",
+    "f_evo"
+  ],
+  "sample_index": 14652,
+  "scope": "Highest deterministic log-likelihood stored by dynesty; not a proven global optimum.",
+  "fixed_simulation_cache": true,
+  "simulation_seed": 12345
+}

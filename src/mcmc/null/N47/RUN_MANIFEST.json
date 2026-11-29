@@ -1,0 +1,255 @@
+{
+  "created_at": "2026-10-26T20:40:09+0800",
+  "approved_scope": "Five remaining young-sample null MCMC configurations, original fresh likelihood, plus recorded logL maxima.",
+  "n_obs": 47,
+  "n_sim": 5000,
+  "steps_per_chain": 2000,
+  "burn_in": 600,
+  "chain_seed_base": 1000,
+  "likelihood_mode": "Fresh population every likelihood evaluation; no common simulation cache.",
+  "null_implementation": "Execute unmodified original full-generator and KDE functions with zeta=0. R=10 and sin_alpha=sin_beta=0.5 are unused internal constants, not sampled null parameters.",
+  "data_sha256": {
+    "period_2_new_47.txt": "a3e3746091486002a6f134c130a0cb7598f972913400b4c2b08ed05952259c82",
+    "vpec_lsr_samples_matrix_47x100.txt": "77d3d2b54780b8f59e955554043918f0a3afd5eb34168272312d3dceafadacee"
+  },
+  "dynesty_dependency_directory": "<original project>/run_code_py/evidence_marginalized_LN_G_prior50_20261026",
+  "lanes": {
+    "full": {
+      "workers": 300,
+      "order": [
+        "maxwell_marginalized",
+        "lognormal_fixed",
+        "gamma_marginalized"
+      ]
+    },
+    "zero": {
+      "workers": 200,
+      "order": [
+        "lognormal_marginalized",
+        "gamma_fixed"
+      ]
+    }
+  },
+  "configurations": {
+    "maxwell_marginalized": {
+      "original_source": "<original project>/run_code_py/run_LSR_47_M_10.py",
+      "source_snapshot": "source_snapshots/run_LSR_47_M_10.py",
+      "n_velocity": 1,
+      "columns": [
+        "sigma_v",
+        "Pb_ms",
+        "k_w",
+        "f_evo",
+        "M_sol",
+        "I_45"
+      ],
+      "initial": [
+        265.0,
+        400.0,
+        1.0,
+        5.0,
+        1.4,
+        1.0
+      ],
+      "proposal_steps": [
+        10.0,
+        20.0,
+        0.05,
+        0.2,
+        0.05,
+        0.05
+      ],
+      "n_chains": 300,
+      "workers": 300,
+      "posterior_filename": "posterior_young_M_47_no_kick_spinup_6param.pkl",
+      "model_name": "M_47_null_MI",
+      "source_sha256": "be66a7b90112ca73c2202bd5ec786132a0dc920c888cd742677725b07ef9aa36",
+      "original_source_sha256": "7062eaf08e6c3e61fcf5b1831fdc27c0ff88ad9dbb7e96b2bf4ab05f74d7fb87"
+    },
+    "lognormal_marginalized": {
+      "original_source": "<original project>/run_code_py/run_LSR_47_LN_11.py",
+      "source_snapshot": "source_snapshots/run_LSR_47_LN_11.py",
+      "n_velocity": 2,
+      "columns": [
+        "mu_log",
+        "sigma_log",
+        "Pb_ms",
+        "k_w",
+        "f_evo",
+        "M_sol",
+        "I_45"
+      ],
+      "initial": [
+        5.5,
+        0.5,
+        400.0,
+        1.0,
+        5.0,
+        1.4,
+        1.0
+      ],
+      "proposal_steps": [
+        0.05,
+        0.03,
+        20.0,
+        0.05,
+        0.2,
+        0.05,
+        0.05
+      ],
+      "n_chains": 200,
+      "workers": 200,
+      "posterior_filename": "posterior_young_LN_47_no_kick_spinup_7param.pkl",
+      "model_name": "LN_47_null_MI",
+      "source_sha256": "2bc707884d7a9061ca4512c7abea6417d0249cce83f16da5f94ad526672cd9ce",
+      "original_source_sha256": "2e2071bf21a0d72d2c9e954f9a1bef0466372b6f71ca6397066fee3d4e3f5929"
+    },
+    "lognormal_fixed": {
+      "original_source": "<original project>/run_code_py/run_LSR_47_LN_9.py",
+      "source_snapshot": "source_snapshots/run_LSR_47_LN_9.py",
+      "n_velocity": 2,
+      "columns": [
+        "mu_log",
+        "sigma_log",
+        "Pb_ms",
+        "k_w",
+        "f_evo"
+      ],
+      "initial": [
+        5.5,
+        0.5,
+        400.0,
+        1.0,
+        5.0
+      ],
+      "proposal_steps": [
+        0.05,
+        0.03,
+        20.0,
+        0.05,
+        0.2
+      ],
+      "n_chains": 300,
+      "workers": 300,
+      "posterior_filename": "posterior_young_LN_47_no_kick_spinup_5param.pkl",
+      "model_name": "LN_47_null_fixed",
+      "source_sha256": "7a1743d56b4d5d9017f59b3ebbc5665d26ea74cccbb6ebf61067e942933d6b70",
+      "original_source_sha256": "47ad473ed3c98ab7612ffe8dffadac53d5dcd3dd3fe063f502f2920231e29257"
+    },
+    "gamma_fixed": {
+      "original_source": "<original project>/run_code_py/run_LSR_47_G_9.py",
+      "source_snapshot": "source_snapshots/run_LSR_47_G_9.py",
+      "n_velocity": 2,
+      "columns": [
+        "k_gamma",
+        "theta_gamma",
+        "Pb_ms",
+        "k_w",
+        "f_evo"
+      ],
+      "initial": [
+        2.0,
+        150.0,
+        400.0,
+        1.0,
+        5.0
+      ],
+      "proposal_steps": [
+        0.1,
+        10.0,
+        20.0,
+        0.05,
+        0.2
+      ],
+      "n_chains": 300,
+      "workers": 200,
+      "posterior_filename": "posterior_young_G_47_no_kick_spinup_5param.pkl",
+      "model_name": "G_47_null_fixed",
+      "source_sha256": "90967272f6e745a0e26b360ba6668d30ecfde0ccdd7178572c456c012ed12e3f",
+      "original_source_sha256": "da7d220ba752c2c211826b06608a0ad3f1d8556f0ec45883fb77ba0e7cafbac7"
+    },
+    "gamma_marginalized": {
+      "original_source": "<original project>/run_code_py/run_LSR_47_G_11.py",
+      "source_snapshot": "source_snapshots/run_LSR_47_G_11.py",
+      "n_velocity": 2,
+      "columns": [
+        "k_gamma",
+        "theta_gamma",
+        "Pb_ms",
+        "k_w",
+        "f_evo",
+        "M_sol",
+        "I_45"
+      ],
+      "initial": [
+        2.0,
+        150.0,
+        400.0,
+        1.0,
+        5.0,
+        1.4,
+        1.0
+      ],
+      "proposal_steps": [
+        0.1,
+        10.0,
+        20.0,
+        0.05,
+        0.2,
+        0.05,
+        0.05
+      ],
+      "n_chains": 300,
+      "workers": 300,
+      "posterior_filename": "posterior_young_G_47_no_kick_spinup_7param.pkl",
+      "model_name": "G_47_null_MI",
+      "source_sha256": "e732ae080c4d0b0d0c22f6abf3656ee45f3e4c8dbb4f2abba8a7ea4d27fb2afc",
+      "original_source_sha256": "a4d664def4bde235d25208518296ba5370afb7ab0b0c1d7809309fe02be16e5f"
+    }
+  },
+  "logL_max_scope": "Actual highest stochastic initial/proposal evaluation encountered, with parameters, chain ID, seed, step and separate post-burn chain maximum. Not a validated deterministic global optimum for BIC.",
+  "shared_priors": {
+    "Pb_ms": [
+      10,
+      5000
+    ],
+    "k_w": [
+      0.1,
+      5
+    ],
+    "f_evo": [
+      1,
+      50
+    ],
+    "M_sol": [
+      0.8,
+      2.5
+    ],
+    "I_45": [
+      0.5,
+      3
+    ]
+  },
+  "velocity_priors": {
+    "sigma_v": [
+      10,
+      1500
+    ],
+    "mu_log": [
+      4,
+      7.5
+    ],
+    "sigma_log": [
+      0.1,
+      2
+    ],
+    "k_gamma": [
+      0.5,
+      10
+    ],
+    "theta_gamma": [
+      10,
+      1000
+    ]
+  }
+}

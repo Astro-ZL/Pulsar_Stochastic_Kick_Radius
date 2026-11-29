@@ -1,0 +1,142 @@
+[
+  {
+    "sample": 47,
+    "case": "lognormal_fixed",
+    "results": "results/evidence/lognormal_fixed",
+    "logL_max_full": -37.748311697072914,
+    "logL_max_null": -37.754366783229,
+    "k_full": 9,
+    "k_null": 5,
+    "delta_logL": 0.006055086156088407,
+    "delta_BIC": 15.388480234528057
+  },
+  {
+    "sample": 47,
+    "case": "lognormal_marginalized",
+    "results": "results/evidence/r2_young47/lognormal_marginalized",
+    "logL_max_full": -37.73322583448095,
+    "logL_max_null": -37.73315631932564,
+    "k_full": 11,
+    "k_null": 7,
+    "delta_logL": -6.951515531028463e-05,
+    "delta_BIC": 15.400729437150854,
+    "script_path": "src/evidence/r2_N47/run_lognormal_marginalized.py"
+  },
+  {
+    "sample": 47,
+    "case": "gamma_fixed",
+    "results": "results/evidence/gamma_fixed",
+    "logL_max_full": -37.93437288812289,
+    "logL_max_null": -37.93947663366151,
+    "k_full": 9,
+    "k_null": 5,
+    "delta_logL": 0.00510374553862647,
+    "delta_BIC": 15.39038291576298
+  },
+  {
+    "sample": 47,
+    "case": "gamma_marginalized",
+    "results": "results/evidence/r2_young47/gamma_marginalized",
+    "logL_max_full": -37.91572613182207,
+    "logL_max_null": -37.92878009032022,
+    "k_full": 11,
+    "k_null": 7,
+    "delta_logL": 0.013053958498147722,
+    "delta_BIC": 15.374482489843938,
+    "script_path": "src/evidence/r2_N47/run_gamma_marginalized.py"
+  },
+  {
+    "sample": 47,
+    "case": "maxwell_fixed",
+    "results": "results/evidence/maxwell_fixed",
+    "logL_max_full": -38.845461078867075,
+    "logL_max_null": -38.855929837184625,
+    "k_full": 8,
+    "k_null": 4,
+    "delta_logL": 0.010468758317550453,
+    "delta_BIC": 15.379652890205133
+  },
+  {
+    "sample": 47,
+    "case": "maxwell_marginalized",
+    "results": "results/evidence/maxwell_marginalized",
+    "logL_max_full": -38.84912735675645,
+    "logL_max_null": -38.84914097833337,
+    "k_full": 10,
+    "k_null": 6,
+    "delta_logL": 1.362157691886523e-05,
+    "delta_BIC": 15.400563163686396
+  },
+  {
+    "sample": 77,
+    "case": "lognormal_fixed",
+    "results": "results/evidence/r2_full77/lognormal_fixed",
+    "logL_max_full": -66.50653381941748,
+    "logL_max_null": -66.50479761659179,
+    "k_full": 9,
+    "k_null": 5,
+    "delta_logL": -0.0017362028256968642,
+    "delta_BIC": 17.37869409306613,
+    "script_path": "src/evidence/r2_N77/run_lognormal_fixed.py"
+  },
+  {
+    "sample": 77,
+    "case": "lognormal_marginalized",
+    "results": "results/evidence/r2_full77/lognormal_marginalized",
+    "logL_max_full": -66.50150254008418,
+    "logL_max_null": -66.49630488565003,
+    "k_full": 11,
+    "k_null": 7,
+    "delta_logL": -0.005197654434141441,
+    "delta_BIC": 17.38561699628302,
+    "script_path": "src/evidence/r2_N77/run_lognormal_marginalized.py"
+  },
+  {
+    "sample": 77,
+    "case": "gamma_fixed",
+    "results": "results/evidence/r2_full77/gamma_fixed",
+    "logL_max_full": -65.76504819787762,
+    "logL_max_null": -65.7866388854692,
+    "k_full": 9,
+    "k_null": 5,
+    "delta_logL": 0.021590687591583446,
+    "delta_BIC": 17.33204031223157,
+    "script_path": "src/evidence/r2_N77/run_gamma_fixed.py"
+  },
+  {
+    "sample": 77,
+    "case": "gamma_marginalized",
+    "results": "results/evidence/r2_full77/gamma_marginalized",
+    "logL_max_full": -65.80264493430374,
+    "logL_max_null": -65.74875063683201,
+    "k_full": 11,
+    "k_null": 7,
+    "delta_logL": -0.05389429747172869,
+    "delta_BIC": 17.483010282358194,
+    "script_path": "src/evidence/r2_N77/run_gamma_marginalized.py"
+  },
+  {
+    "sample": 77,
+    "case": "maxwell_fixed",
+    "results": "results/evidence/r2_full77/maxwell_fixed",
+    "logL_max_full": -70.61885219746135,
+    "logL_max_null": -70.62451936698288,
+    "k_full": 8,
+    "k_null": 4,
+    "delta_logL": 0.005667169521530013,
+    "delta_BIC": 17.363887348371676,
+    "script_path": "src/evidence/r2_N77/run_maxwell_fixed.py"
+  },
+  {
+    "sample": 77,
+    "case": "maxwell_marginalized",
+    "results": "results/evidence/r2_full77/maxwell_marginalized",
+    "logL_max_full": -70.62432916188337,
+    "logL_max_null": -70.62677965248618,
+    "k_full": 10,
+    "k_null": 6,
+    "delta_logL": 0.0024504906028113282,
+    "delta_BIC": 17.370320706209114,
+    "script_path": "src/evidence/r2_N77/run_maxwell_marginalized.py"
+  }
+]

@@ -1,8 +1,8 @@
-# Pulsar Stochastic Kick Radius
+# Pulsar Kick–Spin Coupling
 
-Analysis code, Jupyter notebooks, data and results for **A 9 km Effective Kick Radius for Pulsars: Constraints from a Stochastic Natal-Kick Framework**, by Zheng Li, Zhi-Qiang You, Xiaojin Liu and Xing-Jiang Zhu.
+Analysis code, Jupyter notebooks, data and results for **Pulsar Kick–Spin Coupling: Constraints from a Stochastic Natal-Kick Framework**, by Zheng Li, Zhi-Qiang You, Xiaojin Liu and Xing-Jiang Zhu.
 
-The package includes 12 population-model configurations for the full sample of 77 pulsars and the young subsample of 47 pulsars, four full/null Bayesian evidence comparisons, the single-kick comparison and the four manuscript figures. A supplementary calculation evaluates the LSR distance-prior sensitivity with the Lorimer et al. (2006) Model C prior.
+The archive contains the Full and Null spin models for all 12 configurations of the 77-pulsar and 47-pulsar samples, the 12 matched likelihood comparisons used for the BIC calculation, and the single-kick comparison. It also includes the expanded torque-coupling prior experiments and the five manuscript figures (Figures 1–4 and A1). The earlier Full-model and evidence results are retained. A supplementary calculation evaluates the LSR distance-prior sensitivity with the Lorimer et al. (2006) Model C prior.
 
 ## Getting started
 
@@ -11,7 +11,9 @@ Use Python 3.13.9 and install the dependencies from the repository root:
 ```bash
 python -m pip install -r requirements.txt
 python scripts/verify_archive.py
+python scripts/verify_r2_archive.py
 python scripts/summarize_saved.py
+python scripts/summarize_r2.py
 python scripts/run_figures.py
 ```
 
@@ -22,11 +24,15 @@ The summary and figure commands read the supplied results. Generated files are w
 | Path | Contents |
 |---|---|
 | `data/` | Observational catalog, selected source lists, periods, LSR velocities and velocity-error samples |
-| `src/mcmc/` | Twelve MCMC model configurations |
-| `src/evidence/` | Four full/null dynesty evidence workflows |
+| `src/mcmc/` | Twelve original Full-model MCMC configurations |
+| `src/mcmc/null/` | Null-model drivers and their frozen source functions |
+| `src/mcmc/zeta_prior/` | Twenty-two additional torque-coupling prior configurations |
+| `src/evidence/` | Twelve matched Full/Null nested-sampling comparison workflows |
 | `src/single_kick/` | Single-kick comparison model |
 | `src/lsr_sensitivity/` | Lorimer Model C distance-prior sensitivity fit |
 | `results/` | Posterior samples, evidence results, parameter summaries and execution logs |
+| `results/mcmc_null/` | Twelve complete original Null-model posterior files |
+| `results/zeta_prior/` | Twenty-two complete original extended-prior posterior files |
 | `results/portable_npz/` | Posterior samples and column names in NumPy NPZ format |
 | `Figures/` | Manuscript PDFs and plotting scripts |
 | `notebooks/` | Analysis overview, figure reproduction, LSR preprocessing and single-kick notebooks |
@@ -38,12 +44,24 @@ The summary and figure commands read the supplied results. Generated files are w
 
 `docs/ARTICLE_MAP.md` maps each manuscript figure and table to its files. `docs/DATA_DICTIONARY.md` describes units, source ordering and file formats.
 
+## Second-revision results
+
+The new files reproduce the numerical summaries in Table 1, the likelihood and BIC comparison in Section 5.5, and the radius-versus-prior experiment in Figure 4. The added MCMC archive comprises 12 Null-model and 22 extended-prior posterior files. Each new original MCMC pickle is stored with lossless gzip compression (`.pkl.gz`), with its original and compressed SHA-256 digests recorded in `provenance/r2_posterior_manifest.json`. The Figure 4 grid also uses two existing Maxwellian posteriors for the prior upper limit of 1.
+
+The run settings, sample identities, file paths, and commands for reproducing the new summaries are documented in [docs/R2_ARCHIVE.md](docs/R2_ARCHIVE.md). The reported summaries are calculated from the saved post-burn-in samples. The expanded-prior runs are exploratory, and file verification does not certify sampler convergence.
+
+```bash
+python scripts/verify_r2_archive.py
+python scripts/summarize_r2.py
+python scripts/run_figures.py --figure 4
+```
+
 ## Notebooks
 
 Open the notebooks in Jupyter, or read the HTML files in a web browser:
 
 - `00_archive_overview.ipynb`: input samples and posterior/evidence summaries.
-- `01_reproduce_figures.ipynb`: four manuscript figures and the plotting command.
+- `01_reproduce_figures.ipynb`: original four figures and the plotting command. Figure 4 of the second revision is reproduced by `scripts/run_figures.py --figure 4`.
 - `02_prepare_lsr_data.ipynb`: LSR velocity preprocessing.
 - `03_single_kick_comparison.ipynb`: single-kick posterior summary and fitting entry point.
 - `04_lsr_distance_prior_sensitivity.ipynb`: Lorimer Model C velocities and recorded population-fit results.
@@ -70,7 +88,7 @@ python src/single_kick/run_single_kick.py --execute-fit --ncores 8
 
 Linux is recommended for the parallel fitting scripts. Full fits can take hours or longer, depending on the model and hardware. Each MCMC process runs one chain, so `--ncores` sets both the chain count and parallelism. Model scripts retain their individual default chain counts; `config.json` records the settings associated with the supplied results.
 
-The evidence workflows use `N_sim=20000`, 1000 live points for the full model, 800 live points for the null model and `dlogz=0.05`. Numerical settings and random seeds are specified in the scripts and `config.json`.
+The matched nested-sampling workflows use `N_sim=20000`, 1000 live points for the Full model, 800 live points for the Null model and `dlogz=0.05`. Numerical settings and random seeds are available in the scripts, `config.json`, and the corresponding run manifests. The sampled log-likelihood maxima used for the BIC comparison are kept separate from maxima encountered during stochastic MCMC evaluations.
 
 Set `PULSAR_RUN_DIR` to choose a different output directory. The supplied result files remain in `results/`.
 

@@ -1,0 +1,352 @@
+[
+  {
+    "path": "src/mcmc/null/N47/source_snapshots/run_LSR_47_M_10.py",
+    "original_source": "null/young47/source_snapshots/run_LSR_47_M_10.py",
+    "original_sha256": "7062eaf08e6c3e61fcf5b1831fdc27c0ff88ad9dbb7e96b2bf4ab05f74d7fb87",
+    "archive_sha256": "be66a7b90112ca73c2202bd5ec786132a0dc920c888cd742677725b07ef9aa36",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N47/source_snapshots/run_LSR_47_LN_11.py",
+    "original_source": "null/young47/source_snapshots/run_LSR_47_LN_11.py",
+    "original_sha256": "2e2071bf21a0d72d2c9e954f9a1bef0466372b6f71ca6397066fee3d4e3f5929",
+    "archive_sha256": "2bc707884d7a9061ca4512c7abea6417d0249cce83f16da5f94ad526672cd9ce",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N47/source_snapshots/run_LSR_47_LN_9.py",
+    "original_source": "null/young47/source_snapshots/run_LSR_47_LN_9.py",
+    "original_sha256": "47ad473ed3c98ab7612ffe8dffadac53d5dcd3dd3fe063f502f2920231e29257",
+    "archive_sha256": "7a1743d56b4d5d9017f59b3ebbc5665d26ea74cccbb6ebf61067e942933d6b70",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N47/source_snapshots/run_LSR_47_G_9.py",
+    "original_source": "null/young47/source_snapshots/run_LSR_47_G_9.py",
+    "original_sha256": "da7d220ba752c2c211826b06608a0ad3f1d8556f0ec45883fb77ba0e7cafbac7",
+    "archive_sha256": "90967272f6e745a0e26b360ba6668d30ecfde0ccdd7178572c456c012ed12e3f",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N47/source_snapshots/run_LSR_47_G_11.py",
+    "original_source": "null/young47/source_snapshots/run_LSR_47_G_11.py",
+    "original_sha256": "a4d664def4bde235d25208518296ba5370afb7ab0b0c1d7809309fe02be16e5f",
+    "archive_sha256": "e732ae080c4d0b0d0c22f6abf3656ee45f3e4c8dbb4f2abba8a7ea4d27fb2afc",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N47/run_null_mcmc.py",
+    "original_source": "null/young47/run_null_mcmc.py",
+    "original_sha256": "a26e2cae8fd2a8849bab90634cff89c5030b503a92c22f1e9a12726d588c59c2",
+    "archive_sha256": "e3b24679810aa7444c1a7d4dc8f2e5e3c1a8b1444318aef3fd35c3d475f3cde3",
+    "adaptation": "Path and output portability; worker scheduling may change, recorded chain count and sampler retained"
+  },
+  {
+    "path": "src/mcmc/null/N77/source_snapshots/run_LSR_77_M_8.py",
+    "original_source": "null/full77/source_snapshots/run_LSR_77_M_8.py",
+    "original_sha256": "3a0b0138d5a1c1f0dab2ab68ee17205a598350df6acdb2fda3f5cc4118cd8bf7",
+    "archive_sha256": "da2199a06627305ecd545921598f72d071b6f86bef3edb79073cbc50fdb7938b",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N77/source_snapshots/run_LSR_77_M_10.py",
+    "original_source": "null/full77/source_snapshots/run_LSR_77_M_10.py",
+    "original_sha256": "fe8663f0af1b4627f2faa5554ead9e951b54e0c4f13a6b49170e80af7d14f7e8",
+    "archive_sha256": "fd70324d42921c73213feec26056240d099e59b865ab5a9117ef82c5ed4ad411",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N77/source_snapshots/run_LSR_77_LN_9.py",
+    "original_source": "null/full77/source_snapshots/run_LSR_77_LN_9.py",
+    "original_sha256": "cc6bbb196fb6488f51e27e2a247c79165f463a25c39744c19047e02edba6f12c",
+    "archive_sha256": "3e234c1b9046d15c38dff3186236af98ff4840ed87ce33820748a1b1d5b03346",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N77/source_snapshots/run_LSR_77_LN_11.py",
+    "original_source": "null/full77/source_snapshots/run_LSR_77_LN_11.py",
+    "original_sha256": "a510b985c66cb258aff69f898da8271f1ace4e4163472a767130d9251a559ee8",
+    "archive_sha256": "fcaa6bac01f461d44f6d96610d7046b3a18cf190dad3665c1c72f8aec68f0b29",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N77/source_snapshots/run_LSR_77_G_9.py",
+    "original_source": "null/full77/source_snapshots/run_LSR_77_G_9.py",
+    "original_sha256": "44f3d641ee1628e288e080fdfd4807310839caea6e3680c566ecb9fcc19de088",
+    "archive_sha256": "9952b5ee8a72bc2c86104381a72ba7f2fd84d6f89d8bd46041c5a9fe3d4407a2",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N77/source_snapshots/run_LSR_77_G_11.py",
+    "original_source": "null/full77/source_snapshots/run_LSR_77_G_11.py",
+    "original_sha256": "0f8ff9b07ed001f084dc52c7fb7bbb38bc42e637f5b3c1a18c02a188c82f9a68",
+    "archive_sha256": "11da79b9ca638b5a6c543b9d5452d3f984c53633642e8453e2a32b56f6288cee",
+    "adaptation": "Repository-relative data and output paths"
+  },
+  {
+    "path": "src/mcmc/null/N77/run_null_mcmc.py",
+    "original_source": "null/full77/run_null_mcmc.py",
+    "original_sha256": "b6c6d67ff82cd8b2182c6f6b8c1f1f88cbc1a4a7307c17f23a14274b04d06deb",
+    "archive_sha256": "2652c0032a042141db472eea09d14b3aa1b6cb43406d27fb3d2707d6933c728a",
+    "adaptation": "Path and output portability; worker scheduling may change, recorded chain count and sampler retained"
+  },
+  {
+    "path": "src/mcmc/null/N47/run_maxwell_fixed_legacy.py",
+    "original_source": "null/young47/run_LSR_Compair_M_8.py",
+    "original_sha256": "8248357758367455cd031c8807532b33db1c958280e462dc1d4b30868c900cf6",
+    "archive_sha256": "1f567fcd6274075d7da3285abb1606fdf247b046dc4400e7c2e547fb3e89119f",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0002/run_LSR_47_LN_9.py",
+    "original_source": "zeta/upper2/scripts/run_LSR_47_LN_9.py",
+    "original_sha256": "ed282992195df9ac9bc806b629b08465bcd51479a6432779bc972d0f01a79c1e",
+    "archive_sha256": "d89050e2d2edaf4eeb5ed1473c1f54140896b8e527e6351d67090b4baea8f431",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0002/run_LSR_47_M_8.py",
+    "original_source": "zeta/upper2/scripts/run_LSR_47_M_8.py",
+    "original_sha256": "cf26ef240dd8da11917049f116894ed56ab9bb1ede40b1e0cefeb2aa0f210c98",
+    "archive_sha256": "05ecdf37cf4726030c2e48ce837494c4eb4ec4986e9c6f5bac54ec65b64a6d00",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0002/run_LSR_47_G_9.py",
+    "original_source": "zeta/upper2/scripts/run_LSR_47_G_9.py",
+    "original_sha256": "d93f34fcb6771447ae672d0228fab7b28ba399794b7275b0daf79127175e6852",
+    "archive_sha256": "1f1657a89a6b8456f8a4561edec3237020131c972b5789a8f3d5439fcfa74463",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0002/run_LSR_47_LN_11.py",
+    "original_source": "zeta/upper2/scripts/run_LSR_47_LN_11.py",
+    "original_sha256": "1f9e88ea7d3fd3c0528ea6083ac4ae8ac7c1bfa011e5871ae2e1e859f44cf999",
+    "archive_sha256": "6cc26d39fc9dab93b1af1e64cf805c492e7a2db348c4b7d00078e08ea9a001ac",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0002/run_LSR_47_M_10.py",
+    "original_source": "zeta/upper2/scripts/run_LSR_47_M_10.py",
+    "original_sha256": "3b25155c9dcebc435f970e21937e92618ae108dba2873a33d03085395adea54f",
+    "archive_sha256": "4d2a26c3fd2aeebb5ad9a0d6fc8f3d7a3312954a08c3fb4e2f830a50b49c86a2",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0002/run_LSR_47_G_11.py",
+    "original_source": "zeta/upper2/scripts/run_LSR_47_G_11.py",
+    "original_sha256": "0bc5d5b656b92e660bb6364faa1222043db11ff0f7a743a02a064e5846d4018c",
+    "archive_sha256": "06bc3aa8df15bf0d0afff84a78d525792dabb2b6bd026e71163f1ff8dbaa55cb",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0004/maxwell_fixed_zeta0to4.py",
+    "original_source": "zeta/sweep/scripts/maxwell_fixed_zeta0to4.py",
+    "original_sha256": "47995344eefb26ea4097b271caa7a2b8413b3fb0bc7970ad2cf39b1e4e7fed56",
+    "archive_sha256": "4a00df2920eebbd34c2617dc3e086caa9b4a374d310d80a85f661a9419767348",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0010/maxwell_fixed_zeta0to10.py",
+    "original_source": "zeta/sweep/scripts/maxwell_fixed_zeta0to10.py",
+    "original_sha256": "b9bb6d95ac85dca5f47234b5a212a4a591d3a82aa2e7810dc8a408133bc6818a",
+    "archive_sha256": "dc82268c882ea498779e7a08d0a4530cf3382495d6de715a78fe3c5a2ac928cf",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0050/maxwell_fixed_zeta0to50.py",
+    "original_source": "zeta/sweep/scripts/maxwell_fixed_zeta0to50.py",
+    "original_sha256": "87719f5b7ed9573432360669f90e55229b1e89ad53e3bc38dd502916952505f2",
+    "archive_sha256": "e88fd36c630b096d601f6618de9cf5191a262b8fb5c2c721ecc0d2f155becb35",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0100/maxwell_fixed_zeta0to100.py",
+    "original_source": "zeta/sweep/scripts/maxwell_fixed_zeta0to100.py",
+    "original_sha256": "50e53446ff9fd0654d9d643359091218684648733b8fd72d381c37c155d7a19a",
+    "archive_sha256": "a8100cf37c9e1f16c7322a55cf6fe7ae12bcb143b989654fc172ca2b62a1e297",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_1000/maxwell_fixed_zeta0to1000.py",
+    "original_source": "zeta/sweep/scripts/maxwell_fixed_zeta0to1000.py",
+    "original_sha256": "dbe21a1355c5caf2df8699489debe4cc6b9effde645b7826762e85350c63dcfa",
+    "archive_sha256": "bee17071a87e8b6e8b0e8e2afa489c954826521e5042efb6d84a5944e450d46f",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0004/maxwell_marginalized_zeta0to4.py",
+    "original_source": "zeta/sweep/scripts/maxwell_marginalized_zeta0to4.py",
+    "original_sha256": "96f4a155f7640586a2df28b5c7b2fda2f67935365ea3b0a72feaf3e74fb3e99f",
+    "archive_sha256": "8d5be81411517557b9a64fc45b044d104e1674a8668a7f4b3e7c941d44d923b7",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0010/maxwell_marginalized_zeta0to10.py",
+    "original_source": "zeta/sweep/scripts/maxwell_marginalized_zeta0to10.py",
+    "original_sha256": "d49b1864d1f4b01f2c92ec8757bba938e400d31ae64795b3f012b067078eaa82",
+    "archive_sha256": "4d36ba999454d4fd25756ee5540fb9a4bda79a2ee2c21f2d3102f7b4ec8d3d0b",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0050/maxwell_marginalized_zeta0to50.py",
+    "original_source": "zeta/sweep/scripts/maxwell_marginalized_zeta0to50.py",
+    "original_sha256": "b616232d08292df76cdd90407308e67314d8d0e42d68456430be4b7ba6fd42c3",
+    "archive_sha256": "1d860b953aec9675859fa06aa96a8231bbe77a88bfe17f26aa6dc5b1923ea191",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0100/maxwell_marginalized_zeta0to100.py",
+    "original_source": "zeta/sweep/scripts/maxwell_marginalized_zeta0to100.py",
+    "original_sha256": "391423a97aac17c4c13ee1220f341b2fc5f39a7a2004dc3cad43ad93a4cc0235",
+    "archive_sha256": "e9f782babab51207aba5f035a1e07d27f5c01036689e3c7bdfa35e476e671ab7",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_1000/maxwell_marginalized_zeta0to1000.py",
+    "original_source": "zeta/sweep/scripts/maxwell_marginalized_zeta0to1000.py",
+    "original_sha256": "a9afd22323006fcebed1bb214963f521d3925997a873b1d428d0b28d5bdea03c",
+    "archive_sha256": "58d4dab44714adb7b908a884681c7f62d9407da1a591303e066fdbd30302b760",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0200/maxwell_fixed_zeta0to200.py",
+    "original_source": "zeta/tail/scripts/maxwell_fixed_zeta0to200.py",
+    "original_sha256": "c0a772e1aa5a62c75996556ce4a9a762b6eda11ce57e665ae1afdb5a78213490",
+    "archive_sha256": "ecd1aa6f31f330e9bb84ee76388794236cb544c60ae5215864cbe53b2865a4eb",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0200/maxwell_marginalized_zeta0to200.py",
+    "original_source": "zeta/tail/scripts/maxwell_marginalized_zeta0to200.py",
+    "original_sha256": "47ab06b8ba36ca002bc52b629d2a13f2a1af55d09b645cac4b94a2773c28c7a6",
+    "archive_sha256": "75e11d749fe0eb0bafcbd766522728329fd6cb105a8f0f4f510d107e5fdf3184",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0500/maxwell_fixed_zeta0to500.py",
+    "original_source": "zeta/tail/scripts/maxwell_fixed_zeta0to500.py",
+    "original_sha256": "5dd214bd3e313133eaee6016a3fdc7fed716544bf52b3fdb3a41a3ca768b5cb5",
+    "archive_sha256": "02db280e5a9a1552a71e7aee15ebfa73ccedcb5c7673fd1be67f97a8f8dc9230",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0500/maxwell_marginalized_zeta0to500.py",
+    "original_source": "zeta/tail/scripts/maxwell_marginalized_zeta0to500.py",
+    "original_sha256": "4424e086a4aa349b168ea426236b0774e6c4bfc14c2e16c06213d54f1839d1e5",
+    "archive_sha256": "a7809ef40eae934049a6f8dba805358b56c1393c9a371ef6662a5487dbc35a45",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0800/maxwell_fixed_zeta0to800.py",
+    "original_source": "zeta/tail/scripts/maxwell_fixed_zeta0to800.py",
+    "original_sha256": "5288a1be8e96c1fe0019387c6b7140fb18d55ffc6c7447c01ba4b9e603eaf337",
+    "archive_sha256": "827ccf005b22fd4a3c49b87b952e4931813357f69d07a0b6e9ef45e7e8d8d8cb",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/mcmc/zeta_prior/N47/upper_0800/maxwell_marginalized_zeta0to800.py",
+    "original_source": "zeta/tail/scripts/maxwell_marginalized_zeta0to800.py",
+    "original_sha256": "1ba5ab3a2770da9f16e0d8c13895e8ff00aacb2ad61cb324420823250a140f65",
+    "archive_sha256": "d7ca068444291fb19da7438cb5ed96b092e51b165bfd5a92dcfc0057e34cdaaf",
+    "adaptation": "Repository-relative data and output paths; explicit run flag and optional worker/step counts; recorded defaults preserved"
+  },
+  {
+    "path": "src/evidence/r2_N47/run_gamma_marginalized.py",
+    "original_source": "evidence/N47/run_gamma_marginalized.py",
+    "original_sha256": "a5d12a60f80766b1867607fe1ffdf3aec88fd1b9961b9f79a7fb330e4936ca83",
+    "archive_sha256": "5053fb1b6d3ef193a37572a94270478983cc840fffa15c81cc63dda4e3c7c3a7",
+    "adaptation": "Repository-relative input and output paths and explicit fit flag"
+  },
+  {
+    "path": "src/evidence/r2_N47/run_lognormal_marginalized.py",
+    "original_source": "evidence/N47/run_lognormal_marginalized.py",
+    "original_sha256": "4c7d65fef6a8d04ce896b6d7743e0b6494c533b126bd6d69e4122c3f251ec062",
+    "archive_sha256": "867622fc174b04fc4edf4b097768b4a1a9ec503364e8663c108a502bb44a583b",
+    "adaptation": "Repository-relative input and output paths and explicit fit flag"
+  },
+  {
+    "path": "src/evidence/r2_N77/run_gamma_fixed.py",
+    "original_source": "evidence/N77/run_gamma_fixed.py",
+    "original_sha256": "357f355afd82ef5b5fc66d2d6a4ad237896ca655bed7fca57ba6ed8dd49276ee",
+    "archive_sha256": "502a856e56571a250aa546f40c9a79b39e15342d1db6221e848a47b56e7185a2",
+    "adaptation": "Repository-relative input and output paths and explicit fit flag"
+  },
+  {
+    "path": "src/evidence/r2_N77/run_gamma_marginalized.py",
+    "original_source": "evidence/N77/run_gamma_marginalized.py",
+    "original_sha256": "036e45c8789af2b3f70145948b34b683512d40bfb2eec849095002f3a1240f91",
+    "archive_sha256": "8381971f247ab3d8284ab1ab39bdc3c985cfde83e632076e2473ebfe9789c6b9",
+    "adaptation": "Repository-relative input and output paths and explicit fit flag"
+  },
+  {
+    "path": "src/evidence/r2_N77/run_lognormal_fixed.py",
+    "original_source": "evidence/N77/run_lognormal_fixed.py",
+    "original_sha256": "3c20e2e22f38a9fcb31e6922f8e05be90a1c006d429e0b4e17491785a1efc716",
+    "archive_sha256": "ba2ddf1c1f72fd9c9844edb5f2f7d4b50ebb5e44c376059cd5be52020f5d2b57",
+    "adaptation": "Repository-relative input and output paths and explicit fit flag"
+  },
+  {
+    "path": "src/evidence/r2_N77/run_lognormal_marginalized.py",
+    "original_source": "evidence/N77/run_lognormal_marginalized.py",
+    "original_sha256": "8a2db07ce7ddd63a66501ac7105733c0985fb01a5c8ad69bac243f0c6ea3ca3f",
+    "archive_sha256": "bb16fc65c33655ba6f95d06c0a592759d3e4dbf4ff30c7f5a3460704f4919476",
+    "adaptation": "Repository-relative input and output paths and explicit fit flag"
+  },
+  {
+    "path": "src/evidence/r2_N77/run_maxwell_fixed.py",
+    "original_source": "evidence/N77/run_maxwell_fixed.py",
+    "original_sha256": "7752f3023b527a1bc6405bffad0d8175662ac5325cf8975e25c4e985e1bbd300",
+    "archive_sha256": "5aa047d73bdcc18246dca99c2f7847a71055705817dbe57cd24b6a0ee8d4ad34",
+    "adaptation": "Repository-relative input and output paths and explicit fit flag"
+  },
+  {
+    "path": "src/evidence/r2_N77/run_maxwell_marginalized.py",
+    "original_source": "evidence/N77/run_maxwell_marginalized.py",
+    "original_sha256": "296c631ebadaf5cb4f2517bfd45012d33d7b7fbe42aebbdfde862b1350fbd61c",
+    "archive_sha256": "e3b2a7b3e81ee3e6ccad0300f6f6f020704a5b127c2c3b17fedcd6aaad3a93bd",
+    "adaptation": "Repository-relative input and output paths and explicit fit flag"
+  },
+  {
+    "path": "src/mcmc/null/N77/direct_null_models/gamma_fixed.py",
+    "original_source": "null/full77/direct_null_models/gamma_fixed.py",
+    "original_sha256": "58e0dd1ed775b4dc3beb9d5fedc68d28531a75f91b721eef2f0f5513ae579ff6",
+    "archive_sha256": "58e0dd1ed775b4dc3beb9d5fedc68d28531a75f91b721eef2f0f5513ae579ff6",
+    "adaptation": "Unmodified alternative direct-Null implementation used for the equivalence checks"
+  },
+  {
+    "path": "src/mcmc/null/N77/direct_null_models/gamma_marginalized.py",
+    "original_source": "null/full77/direct_null_models/gamma_marginalized.py",
+    "original_sha256": "75db6a699877b5bac05d8cb75dea01d168a3254c47efca82d984f2a1b5b30bb6",
+    "archive_sha256": "75db6a699877b5bac05d8cb75dea01d168a3254c47efca82d984f2a1b5b30bb6",
+    "adaptation": "Unmodified alternative direct-Null implementation used for the equivalence checks"
+  },
+  {
+    "path": "src/mcmc/null/N77/direct_null_models/lognormal_fixed.py",
+    "original_source": "null/full77/direct_null_models/lognormal_fixed.py",
+    "original_sha256": "c128d6b664f8d5e56d66fa9d8232d9e7141d3ca2766d58ccede9f66d52f139c1",
+    "archive_sha256": "c128d6b664f8d5e56d66fa9d8232d9e7141d3ca2766d58ccede9f66d52f139c1",
+    "adaptation": "Unmodified alternative direct-Null implementation used for the equivalence checks"
+  },
+  {
+    "path": "src/mcmc/null/N77/direct_null_models/lognormal_marginalized.py",
+    "original_source": "null/full77/direct_null_models/lognormal_marginalized.py",
+    "original_sha256": "0b3f5daa195e581e28e04cf7e7aa90b695486385a7e9aecbbfd4c39e8dc05310",
+    "archive_sha256": "0b3f5daa195e581e28e04cf7e7aa90b695486385a7e9aecbbfd4c39e8dc05310",
+    "adaptation": "Unmodified alternative direct-Null implementation used for the equivalence checks"
+  },
+  {
+    "path": "src/mcmc/null/N77/direct_null_models/maxwell_fixed.py",
+    "original_source": "null/full77/direct_null_models/maxwell_fixed.py",
+    "original_sha256": "dfe0b6950ce1183142e4170bf5716156b5e0d80fc6f86fe30d8157f5cf1b4593",
+    "archive_sha256": "dfe0b6950ce1183142e4170bf5716156b5e0d80fc6f86fe30d8157f5cf1b4593",
+    "adaptation": "Unmodified alternative direct-Null implementation used for the equivalence checks"
+  },
+  {
+    "path": "src/mcmc/null/N77/direct_null_models/maxwell_marginalized.py",
+    "original_source": "null/full77/direct_null_models/maxwell_marginalized.py",
+    "original_sha256": "db8819d9c6ff458e9f519da32e900ff3853fdd812c5d8e29a2dec6555d0b5369",
+    "archive_sha256": "db8819d9c6ff458e9f519da32e900ff3853fdd812c5d8e29a2dec6555d0b5369",
+    "adaptation": "Unmodified alternative direct-Null implementation used for the equivalence checks"
+  }
+]

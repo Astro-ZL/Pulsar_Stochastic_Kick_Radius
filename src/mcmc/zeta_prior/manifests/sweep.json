@@ -1,0 +1,197 @@
+{
+  "description": "Young N=47 Maxwellian fixed/marginalized zeta prior sensitivity, 10 jobs of 100 chains",
+  "created_at": "2026-11-03T16:40:48.797627",
+  "radius_prior": [
+    0.1,
+    50
+  ],
+  "zeta_priors": [
+    4,
+    10,
+    50,
+    100,
+    1000
+  ],
+  "steps_per_chain": 4000,
+  "simulation_sources_per_likelihood": 5000,
+  "multistart": "100 log-spaced zeta starts from 0.05 to min(0.95U,30), stratified wide Q starts 0.15 to 20 km; R clipped only for initial value, not posterior support; 1% seed jitter",
+  "lanes": {
+    "slot1": [
+      "maxwell_fixed_zeta0to4",
+      "maxwell_fixed_zeta0to100"
+    ],
+    "slot2": [
+      "maxwell_marginalized_zeta0to4",
+      "maxwell_marginalized_zeta0to100"
+    ],
+    "slot3": [
+      "maxwell_fixed_zeta0to10",
+      "maxwell_fixed_zeta0to1000"
+    ],
+    "slot4": [
+      "maxwell_marginalized_zeta0to10",
+      "maxwell_marginalized_zeta0to1000"
+    ],
+    "slot5": [
+      "maxwell_fixed_zeta0to50",
+      "maxwell_marginalized_zeta0to50"
+    ]
+  },
+  "cases": {
+    "maxwell_fixed_zeta0to4": {
+      "case": "maxwell_fixed_zeta0to4",
+      "kind": "fixed",
+      "zeta_upper": 4,
+      "proposal_zeta_sigma": 0.25,
+      "source": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_8.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_fixed_zeta0to4.py",
+      "workers": 100,
+      "steps": 4000,
+      "burnin_fraction": 0.3,
+      "chains": 100,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/results/maxwell_fixed_zeta0to4/posterior_young_M_47_8param.pkl",
+      "source_sha256": "cf26ef240dd8da11917049f116894ed56ab9bb1ede40b1e0cefeb2aa0f210c98",
+      "run_sha256": "47995344eefb26ea4097b271caa7a2b8413b3fb0bc7970ad2cf39b1e4e7fed56"
+    },
+    "maxwell_fixed_zeta0to10": {
+      "case": "maxwell_fixed_zeta0to10",
+      "kind": "fixed",
+      "zeta_upper": 10,
+      "proposal_zeta_sigma": 0.5,
+      "source": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_8.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_fixed_zeta0to10.py",
+      "workers": 100,
+      "steps": 4000,
+      "burnin_fraction": 0.3,
+      "chains": 100,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/results/maxwell_fixed_zeta0to10/posterior_young_M_47_8param.pkl",
+      "source_sha256": "cf26ef240dd8da11917049f116894ed56ab9bb1ede40b1e0cefeb2aa0f210c98",
+      "run_sha256": "b9bb6d95ac85dca5f47234b5a212a4a591d3a82aa2e7810dc8a408133bc6818a"
+    },
+    "maxwell_fixed_zeta0to50": {
+      "case": "maxwell_fixed_zeta0to50",
+      "kind": "fixed",
+      "zeta_upper": 50,
+      "proposal_zeta_sigma": 1.0,
+      "source": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_8.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_fixed_zeta0to50.py",
+      "workers": 100,
+      "steps": 4000,
+      "burnin_fraction": 0.3,
+      "chains": 100,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/results/maxwell_fixed_zeta0to50/posterior_young_M_47_8param.pkl",
+      "source_sha256": "cf26ef240dd8da11917049f116894ed56ab9bb1ede40b1e0cefeb2aa0f210c98",
+      "run_sha256": "87719f5b7ed9573432360669f90e55229b1e89ad53e3bc38dd502916952505f2"
+    },
+    "maxwell_fixed_zeta0to100": {
+      "case": "maxwell_fixed_zeta0to100",
+      "kind": "fixed",
+      "zeta_upper": 100,
+      "proposal_zeta_sigma": 2.0,
+      "source": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_8.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_fixed_zeta0to100.py",
+      "workers": 100,
+      "steps": 4000,
+      "burnin_fraction": 0.3,
+      "chains": 100,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/results/maxwell_fixed_zeta0to100/posterior_young_M_47_8param.pkl",
+      "source_sha256": "cf26ef240dd8da11917049f116894ed56ab9bb1ede40b1e0cefeb2aa0f210c98",
+      "run_sha256": "50e53446ff9fd0654d9d643359091218684648733b8fd72d381c37c155d7a19a"
+    },
+    "maxwell_fixed_zeta0to1000": {
+      "case": "maxwell_fixed_zeta0to1000",
+      "kind": "fixed",
+      "zeta_upper": 1000,
+      "proposal_zeta_sigma": 10.0,
+      "source": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_8.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_fixed_zeta0to1000.py",
+      "workers": 100,
+      "steps": 4000,
+      "burnin_fraction": 0.3,
+      "chains": 100,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/results/maxwell_fixed_zeta0to1000/posterior_young_M_47_8param.pkl",
+      "source_sha256": "cf26ef240dd8da11917049f116894ed56ab9bb1ede40b1e0cefeb2aa0f210c98",
+      "run_sha256": "dbe21a1355c5caf2df8699489debe4cc6b9effde645b7826762e85350c63dcfa"
+    },
+    "maxwell_marginalized_zeta0to4": {
+      "case": "maxwell_marginalized_zeta0to4",
+      "kind": "marginalized",
+      "zeta_upper": 4,
+      "proposal_zeta_sigma": 0.25,
+      "source": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_10.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_marginalized_zeta0to4.py",
+      "workers": 100,
+      "steps": 4000,
+      "burnin_fraction": 0.3,
+      "chains": 100,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/results/maxwell_marginalized_zeta0to4/posterior_young_47_10param.pkl",
+      "source_sha256": "3b25155c9dcebc435f970e21937e92618ae108dba2873a33d03085395adea54f",
+      "run_sha256": "96f4a155f7640586a2df28b5c7b2fda2f67935365ea3b0a72feaf3e74fb3e99f"
+    },
+    "maxwell_marginalized_zeta0to10": {
+      "case": "maxwell_marginalized_zeta0to10",
+      "kind": "marginalized",
+      "zeta_upper": 10,
+      "proposal_zeta_sigma": 0.5,
+      "source": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_10.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_marginalized_zeta0to10.py",
+      "workers": 100,
+      "steps": 4000,
+      "burnin_fraction": 0.3,
+      "chains": 100,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/results/maxwell_marginalized_zeta0to10/posterior_young_47_10param.pkl",
+      "source_sha256": "3b25155c9dcebc435f970e21937e92618ae108dba2873a33d03085395adea54f",
+      "run_sha256": "d49b1864d1f4b01f2c92ec8757bba938e400d31ae64795b3f012b067078eaa82"
+    },
+    "maxwell_marginalized_zeta0to50": {
+      "case": "maxwell_marginalized_zeta0to50",
+      "kind": "marginalized",
+      "zeta_upper": 50,
+      "proposal_zeta_sigma": 1.0,
+      "source": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_10.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_marginalized_zeta0to50.py",
+      "workers": 100,
+      "steps": 4000,
+      "burnin_fraction": 0.3,
+      "chains": 100,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/results/maxwell_marginalized_zeta0to50/posterior_young_47_10param.pkl",
+      "source_sha256": "3b25155c9dcebc435f970e21937e92618ae108dba2873a33d03085395adea54f",
+      "run_sha256": "b616232d08292df76cdd90407308e67314d8d0e42d68456430be4b7ba6fd42c3"
+    },
+    "maxwell_marginalized_zeta0to100": {
+      "case": "maxwell_marginalized_zeta0to100",
+      "kind": "marginalized",
+      "zeta_upper": 100,
+      "proposal_zeta_sigma": 2.0,
+      "source": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_10.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_marginalized_zeta0to100.py",
+      "workers": 100,
+      "steps": 4000,
+      "burnin_fraction": 0.3,
+      "chains": 100,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/results/maxwell_marginalized_zeta0to100/posterior_young_47_10param.pkl",
+      "source_sha256": "3b25155c9dcebc435f970e21937e92618ae108dba2873a33d03085395adea54f",
+      "run_sha256": "391423a97aac17c4c13ee1220f341b2fc5f39a7a2004dc3cad43ad93a4cc0235"
+    },
+    "maxwell_marginalized_zeta0to1000": {
+      "case": "maxwell_marginalized_zeta0to1000",
+      "kind": "marginalized",
+      "zeta_upper": 1000,
+      "proposal_zeta_sigma": 10.0,
+      "source": "<original project>/run_code_py/young47_mcmc_zeta0to2_20261102/scripts/run_LSR_47_M_10.py",
+      "script": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/scripts/maxwell_marginalized_zeta0to1000.py",
+      "workers": 100,
+      "steps": 4000,
+      "burnin_fraction": 0.3,
+      "chains": 100,
+      "pkl_path": "<original project>/run_code_py/young47_mcmc_zeta_prior_sweep_20261103/results/maxwell_marginalized_zeta0to1000/posterior_young_47_10param.pkl",
+      "source_sha256": "3b25155c9dcebc435f970e21937e92618ae108dba2873a33d03085395adea54f",
+      "run_sha256": "a9afd22323006fcebed1bb214963f521d3925997a873b1d428d0b28d5bdea03c"
+    }
+  },
+  "other_priors": "unchanged from baseline",
+  "original_data": "same LSR 47x100 matrix",
+  "notes": "Stochastic KDE unchanged; convergence of samples not established by completion alone.",
+  "proposal_kernel": "25% ridge R*=exp(-eps),zeta*=exp(eps), eps~N(0,0.4); 45% local RW zeta sigma .15; 30% broad RW zeta sigma by U; original RW other parameters; detailed-balance-preserving for fixed uniform prior",
+  "pilot_initial": "Original log-stratified independent R,zeta starts yielded -inf logL for upper=1000 at high zeta; replaced with viable Q-stratified starts; prior unchanged."
+}

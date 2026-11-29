@@ -1,6 +1,6 @@
 {
-  "archive_version": "1.0.0",
-  "manuscript_title": "A 9 km Effective Kick Radius for Pulsars: Constraints from a Stochastic Natal-Kick Framework",
+  "archive_version": "1.1.0",
+  "manuscript_title": "Pulsar Kick–Spin Coupling: Constraints from a Stochastic Natal-Kick Framework",
   "github_url": "https://github.com/Astro-ZL/Pulsar_Stochastic_Kick_Radius",
   "doi": null,
   "mcmc_models": [
@@ -256,5 +256,43 @@
     "steps_per_chain": 2000,
     "burn_fraction": 0.3,
     "seeds": "1000 + chain_index"
+  },
+  "r2": {
+    "null_mcmc": {
+      "configurations": 12,
+      "manifests": [
+        "src/mcmc/null/N47/RUN_MANIFEST.json",
+        "src/mcmc/null/N77/RUN_MANIFEST.json"
+      ]
+    },
+    "zeta_prior": {
+      "additional_configurations": 22,
+      "sample": 47,
+      "radius_prior_km": [
+        0.1,
+        50
+      ],
+      "maxwellian_prior_upper_grid": [
+        1,
+        2,
+        4,
+        10,
+        50,
+        100,
+        200,
+        500,
+        800,
+        1000
+      ],
+      "figure4_points": 20,
+      "manifests_directory": "src/mcmc/zeta_prior/manifests/"
+    },
+    "posterior_manifest": "provenance/r2_posterior_manifest.json",
+    "likelihood_comparison": {
+      "configurations": 12,
+      "manifest": "provenance/r2_likelihood_manifest.json"
+    },
+    "source_hashes": "provenance/r2_source_hashes.json",
+    "documentation": "docs/R2_ARCHIVE.md"
   }
 }

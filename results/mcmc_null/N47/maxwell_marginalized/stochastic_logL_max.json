@@ -1,0 +1,47 @@
+{
+  "logL_max": -35.61097741318536,
+  "theta": [
+    246.74434223205418,
+    651.4569865171165,
+    0.9592240157844044,
+    1.6168036790232514,
+    1.0326912568056796,
+    2.155050548775571
+  ],
+  "chain_id_zero_based": 35,
+  "chain_seed": 1035,
+  "step_zero_based": 549,
+  "phase": "burn_in",
+  "parameter_names": [
+    "sigma_v",
+    "Pb_ms",
+    "k_w",
+    "f_evo",
+    "M_sol",
+    "I_45"
+  ],
+  "n_sim": 5000,
+  "n_chains": 300,
+  "steps_per_chain": 2000,
+  "total_likelihood_evaluations": 600300,
+  "includes_burn_in": true,
+  "scope": "Highest actual initial/proposal log-likelihood evaluation encountered across all chains.",
+  "likelihood_is_stochastic": true,
+  "validated_global_maximum": false,
+  "warning": "This stochastic recorded maximum is not the deterministic optimized maximum used for BIC.",
+  "postburn_chain_maximum": {
+    "logL_max": -35.62766897875499,
+    "theta": [
+      250.25453555177725,
+      329.6888570481267,
+      0.8453589535146253,
+      4.186032542634258,
+      1.054390258011261,
+      0.9235193945404216
+    ],
+    "chain_id_zero_based": 232,
+    "chain_seed": 1232,
+    "step_zero_based": 677,
+    "phase": "post_burn_chain_state"
+  }
+}

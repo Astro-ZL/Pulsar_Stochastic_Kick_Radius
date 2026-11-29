@@ -22,6 +22,10 @@ The LSR producer uses Astropy frame v4.0, R0=8.122 kpc, z_sun=20.8 pc and total 
 
 MCMC pickles contain `columns`, `samples`, `model_name`; dimensions and units are explicit in `provenance/posterior_schema.json`. Dynesty equal-weight pickles contain `columns`, `samples_equal`, `logz`, `logzerr`, `nlive`, `n_sim`, `dlogz`. Native dynesty results are retained as well. Pickles are Python-oriented; neutral NPZ samples and column schemas are also provided, generated from these same frozen arrays.
 
+## Second-revision saved posteriors
+
+The files in `results/mcmc_null/` and `results/zeta_prior/` are losslessly gzip-compressed original MCMC pickles. Read them with `gzip.open(path, "rb")` and `pickle.load` in the recorded Python environment. These contain the original retained draws rather than only parameter summaries. Each file's parameter names, dimensions, run settings where recorded, and byte-level checksums appear in `provenance/r2_posterior_manifest.json`. The new parameter tables give medians and the central 68% intervals (16th and 84th percentiles); `err_minus` and `err_plus` are the positive distances from the median. See `docs/R2_ARCHIVE.md` for the twelve Null-model cases, the wider torque-coupling priors, and the likelihood-comparison files.
+
 ## Lorimer Model C supplement
 
 `data/lorimer2006/` uses the same 77-source row order as `catalog_selected_77.csv`. Distance files are in kpc; ordinary heliocentric and LSR-corrected velocity files are in km/s. Full matrices have shape 77×10,000. Quantile clouds have shape 77×100, obtained at probabilities `(j+0.5)/100`, j=0,...,99. The main and supplemental input arrays are stored separately.

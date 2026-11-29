@@ -1,0 +1,228 @@
+{
+  "configuration": "maxwell_fixed",
+  "n_obs": 77,
+  "radius_prior_km": [
+    0.1,
+    50.0
+  ],
+  "settings": {
+    "n_sim": 20000,
+    "simulation_seed": 12345,
+    "dynesty_full_seed": 202601,
+    "dynesty_null_seed": 202602,
+    "posterior_resampling_seed_offset": 100000,
+    "nlive_full": 1000,
+    "nlive_null": 800,
+    "dlogz": 0.05,
+    "walks": 50,
+    "sample": "rwalk",
+    "bound": "multi",
+    "checkpoint_seconds": 600
+  },
+  "BIC_caveat": "Nominal BIC; this model violates standard regular-identifiability assumptions. Report independently of dynesty Bayes factor.",
+  "models": {
+    "full": {
+      "k_nominal": 8,
+      "logZ": -79.61585718125565,
+      "logZerr_nested_sampling_only": 0.10008531700091566,
+      "logL_max_sampled": -70.61885219746135,
+      "theta_at_logL_max": [
+        213.86182160334553,
+        22.356148562266164,
+        0.3859643397309747,
+        0.9794372945982814,
+        0.9189239999017439,
+        1066.8310535654407,
+        0.8100508990934852,
+        17.52221186243556
+      ],
+      "sample_index_at_logL_max": 13015,
+      "BIC_from_sampled_max": 175.98814776975217,
+      "posterior_file": "<original project>/six_full_null_dynesty_full77_prior50_fixed_20261028/maxwell_fixed/posterior_equal_full.pkl",
+      "raw_dynesty_result": "<original project>/six_full_null_dynesty_full77_prior50_fixed_20261028/maxwell_fixed/dynesty_results_full.pkl",
+      "posterior_samples": 13016,
+      "likelihood_calls": 514996,
+      "posterior_16_50_84": {
+        "sigma_v": [
+          201.95639766593413,
+          215.5111951740215,
+          230.50015259465104
+        ],
+        "R_eff": [
+          12.354278239172395,
+          27.21619257309248,
+          42.081401205518056
+        ],
+        "zeta": [
+          0.24624547915514872,
+          0.5410447836037859,
+          0.8450332670812395
+        ],
+        "sin_alpha": [
+          0.25321002847494395,
+          0.5409331816711931,
+          0.8435912101230217
+        ],
+        "sin_beta": [
+          0.23158471597148148,
+          0.5357503129893564,
+          0.8476605842546119
+        ],
+        "Pb_ms": [
+          731.9572192180224,
+          2402.995725141093,
+          4143.410081487071
+        ],
+        "k_w": [
+          0.717834735129265,
+          0.8457743537903382,
+          0.9783159555619089
+        ],
+        "f_evo": [
+          11.115560375968867,
+          26.400103837446494,
+          42.209708741813365
+        ]
+      }
+    },
+    "zero": {
+      "k_nominal": 4,
+      "logZ": -81.95962530446303,
+      "logZerr_nested_sampling_only": 0.12661823017450113,
+      "logL_max_sampled": -70.62451936698288,
+      "theta_at_logL_max": [
+        215.58475003571252,
+        42.20643499864013,
+        0.8284900912070581,
+        34.42913504851397
+      ],
+      "sample_index_at_logL_max": 12286,
+      "BIC_from_sampled_max": 158.62426042138048,
+      "posterior_file": "<original project>/six_full_null_dynesty_full77_prior50_fixed_20261028/maxwell_fixed/posterior_equal_zero.pkl",
+      "raw_dynesty_result": "<original project>/six_full_null_dynesty_full77_prior50_fixed_20261028/maxwell_fixed/dynesty_results_zero.pkl",
+      "posterior_samples": 12287,
+      "likelihood_calls": 509475,
+      "posterior_16_50_84": {
+        "sigma_v": [
+          202.28100226757365,
+          215.24967161063856,
+          229.59541368983722
+        ],
+        "Pb_ms": [
+          51.83866500312705,
+          175.09088126499802,
+          783.512128092318
+        ],
+        "k_w": [
+          0.7073375261355885,
+          0.8317552183048504,
+          0.9701097353460544
+        ],
+        "f_evo": [
+          1.8977646646385726,
+          8.640260132766265,
+          29.434965758304415
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "lnBF_full_over_null": 2.343768123207383,
+    "lnBF_error_nested_sampling_only": 0.1613977908513519,
+    "BF_full_over_null": 10.420428134107414,
+    "delta_logL_max_sampled_full_minus_null": 0.005667169521530013,
+    "delta_BIC_sampled_full_minus_null": 17.36388734837169
+  },
+  "candidate_maximum_validation": {
+    "name": "maxwell_fixed",
+    "completed": "2026-10-28T20:19:25",
+    "method": "Deterministic production KDE log-likelihood, direct saved-sample re-evaluation, exact full-null mapping, multistart bounded Powell profiling over identifiable velocity, Weibull shape, total observed-period scale.",
+    "not_global_proof": true,
+    "regular_BIC_warning": "Nominal parameter counting violates model regularity/identifiability assumptions.",
+    "sample_logL": {
+      "full": -70.61885219746135,
+      "null": -70.62451936698288
+    },
+    "saved_logL_recheck": {
+      "full": -70.61885219746135,
+      "null": -70.62451936698288
+    },
+    "mapping_likelihood_difference": {
+      "null_to_full": 0.0,
+      "full_to_null": 0.0
+    },
+    "optimization": [
+      {
+        "start": "saved_null",
+        "maxfev": 190,
+        "nfev": 101,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "logL_at_solution": -70.61325527592993,
+        "params_reduced": [
+          213.61980607254523,
+          3.157054660617698,
+          0.8315595930365526
+        ],
+        "params_null": [
+          213.61980607254523,
+          203.03441497950394,
+          0.8315595930365526,
+          7.0710678118654755
+        ]
+      },
+      {
+        "start": "saved_full_mapped",
+        "maxfev": 190,
+        "nfev": 49,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "logL_at_solution": -70.61872570159419,
+        "params_reduced": [
+          213.54337313323967,
+          3.1612843194018905,
+          0.8684700695913893
+        ],
+        "params_null": [
+          213.54337313323967,
+          205.02145780015772,
+          0.8684700695913893,
+          7.0710678118654755
+        ]
+      }
+    ],
+    "n_target_evaluations": 150,
+    "best_full": {
+      "origin": "optim_null_as_full",
+      "logL": -70.61325527592993,
+      "params": [
+        213.61980607254523,
+        1.0,
+        0.0,
+        0.5,
+        0.5,
+        203.03441497950394,
+        0.8315595930365526,
+        7.0710678118654755
+      ]
+    },
+    "best_null": {
+      "origin": "optim_null",
+      "logL": -70.61325527592993,
+      "params": [
+        213.61980607254523,
+        203.03441497950394,
+        0.8315595930365526,
+        7.0710678118654755
+      ]
+    },
+    "refined_BIC": {
+      "full": 175.97695392668933,
+      "null": 158.6017322392746,
+      "delta_full_minus_null": 17.375221687414736
+    },
+    "refined_delta_logL_full_minus_null": 0.0,
+    "elapsed_s": 822.4151046276093,
+    "radius_prior_max_km": 50
+  }
+}
