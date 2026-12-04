@@ -39,7 +39,7 @@ TARGET_COLUMNS = [
 ]
 
 LABELS = [
-    r"$\sigma_{v}$ ($\mathrm{km}\,\mathrm{s}^{-1}$)",
+    r"$\sigma_{M}$ ($\mathrm{km}\,\mathrm{s}^{-1}$)",
     r"$R_{\mathrm{eff}}^{\mathrm{kick}}$ ($\mathrm{km}$)",
     r"$\mathrm{\zeta}_{J}$",
     r"$\sin \alpha_{\mathrm{eff}}$",
@@ -50,7 +50,7 @@ LABELS = [
 ]
 
 PARAM_NAMES = [
-    r"\sigma_{v}",
+    r"\sigma_{M}",
     r"R_{\mathrm{eff}}^{\mathrm{kick}}",
     r"\mathrm{\zeta}_{J}",
     r"\sin \alpha_{\mathrm{eff}}",
