@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this repository and the associated manuscript when using these materials."
 type: software
-title: "Analysis materials for Pulsar Kick–Spin Coupling: Constraints from a Stochastic Natal-Kick Framework"
+title: "Pulsar Kick–Spin Coupling: Constraints from a Stochastic Natal-Kick Framework"
 version: 1.1.0
 authors:
   - family-names: Li
